@@ -2,7 +2,7 @@
   "id": "006",
   "type": "reel",
   "publish_at": "2026-12-01T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -11,5 +11,8 @@
   "render": {
     "composition": "006-charge-cycles",
     "cover_frame": 60
-  }
+  },
+  "media_id": "17980077498174629",
+  "permalink": "https://www.instagram.com/reel/DgabfstBZuP/",
+  "published_at": "2026-12-01T16:39:45+00:00"
 }
