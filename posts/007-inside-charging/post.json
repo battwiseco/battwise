@@ -2,7 +2,7 @@
   "id": "007",
   "type": "carousel",
   "publish_at": "2026-12-02T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/01.jpg",
@@ -12,5 +12,8 @@
     "out/05.jpg",
     "out/06.jpg",
     "out/07.jpg"
-  ]
+  ],
+  "media_id": "18202437613344662",
+  "permalink": "https://www.instagram.com/p/Dgc5QLUkgW5/",
+  "published_at": "2026-12-02T15:37:42+00:00"
 }
