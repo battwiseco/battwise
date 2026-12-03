@@ -2,7 +2,7 @@
   "id": "008",
   "type": "reel",
   "publish_at": "2026-12-03T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -11,5 +11,8 @@
   "render": {
     "composition": "008-freezing-charge",
     "cover_frame": 145
-  }
+  },
+  "media_id": "18081578000739339",
+  "permalink": "https://www.instagram.com/reel/Dgff1D9PajF/",
+  "published_at": "2026-12-03T15:53:49+00:00"
 }
