@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 015 — What's inside an e-bike battery</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .cells { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .cell { width: 66px; height: 130px; border-radius: 14px; background: #1FD6B4; position: relative; display: grid; place-items: center; color: #07131F; font-family: "Space Grotesk"; font-weight: 700; font-size: 22px; }
+  .cell::before { content: ""; position: absolute; top: -12px; left: 22px; width: 22px; height: 12px; border-radius: 4px 4px 0 0; background: #1FD6B4; }
+  .cell.l { background: #B6F55A; } .cell.l::before { background: #B6F55A; }
+  .plus { font-family: "Space Grotesk"; font-weight: 700; font-size: 40px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 10px; }
+  .grid div { height: 54px; border-radius: 10px; background: #1FD6B4; opacity: .85; }
+  .grid div:nth-child(n+11):nth-child(-n+20), .grid div:nth-child(n+31) { background: #B6F55A; }
+  .calc { font-family: "Space Grotesk"; font-weight: 700; font-size: 54px; letter-spacing: -0.02em; }
+  .calc .eq { color: #B6F55A; }
+  .stack { display: flex; flex-direction: column; gap: 12px; }
+  .stack .row { display: flex; gap: 14px; }
+  .stack .row .cell { height: 90px; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">How it works</span>
+    <h1>Your e-bike battery is <span class="hl">dozens of small batteries</span> in a box.</h1>
+    <p class="lead">Here's how they're wired, and what "10S4P" on a label means. Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · One cell -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The building block</span>
+    <h2>One lithium-ion cell = about <span class="hl">3.6 V.</span></h2>
+    <div class="cells"><div class="cell">3.6V</div></div>
+    <p class="lead">A phone runs on a single cell. Anything that needs more voltage or more runtime combines many.</p>
+    <p class="small">3.6 V is the nominal voltage of a typical Li-ion cell. LFP cells are about 3.2 V.</p>
+  </div>
+</section>
+
+<!-- 3 · Series -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Series (S) = more volts</span>
+    <h2>Chain cells end to end and the <span class="hl">voltages add up.</span></h2>
+    <div class="cells">
+      <div class="cell">1</div><div class="cell">2</div><div class="cell">3</div><div class="cell">4</div><div class="cell">5</div>
+      <div class="cell">6</div><div class="cell">7</div><div class="cell">8</div><div class="cell">9</div><div class="cell">10</div>
+    </div>
+    <p class="calc">10 × 3.6 V = <span class="eq">36 V</span></p>
+    <p class="small">Most e-bikes run on 36 V, some on 48 V: more cells in series. Capacity (Ah) stays the same.</p>
+  </div>
+</section>
+
+<!-- 4 · Parallel -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Parallel (P) = more capacity</span>
+    <h2>Put cells side by side and the <span class="hl">amp-hours add up.</span></h2>
+    <div class="stack">
+      <div class="row"><div class="cell l">3.4Ah</div><div class="cell l">3.4Ah</div><div class="cell l">3.4Ah</div><div class="cell l">3.4Ah</div></div>
+    </div>
+    <p class="calc">4 × 3.4 Ah = <span class="eq">13.6 Ah</span></p>
+    <p class="small">Voltage stays at 3.6 V. More Ah means more runtime, and the load is shared between cells.</p>
+  </div>
+</section>
+
+<!-- 5 · 10S4P -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Reading the label</span>
+    <h2>"10S4P" = 10 in series, 4 in parallel. <span class="hl">40 cells.</span></h2>
+    <div class="grid">
+      <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+      <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+      <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+      <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+    </div>
+    <p class="calc">36 V × 13.6 Ah ≈ <span class="eq">490 Wh</span></p>
+    <p class="small">Watt-hours = volts × amp-hours: the real energy in the pack. Same answer as 40 cells × 12.24 Wh each.</p>
+  </div>
+</section>
+
+<!-- 6 · Weakest link -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The catch</span>
+    <h2>A pack is only as strong as its <span class="warn">weakest cell.</span></h2>
+    <p class="lead">In a series chain, a weak cell empties first and fills first. That's why packs use matched cells and a BMS watches every group.</p>
+    <p class="small">It's also why a worn pack is usually replaced as a whole: one new cell among old ones throws off the balance.</p>
+  </div>
+</section>
+
+<!-- 7 · Takeaway + sources -->
+<section class="slide">
+  <div class="body" style="gap:30px">
+    <span class="tag">The takeaway</span>
+    <h2>Series adds <span class="hl">volts.</span> Parallel adds <span class="hl">amp-hours.</span> Volts × Ah = Wh.</h2>
+    <p class="lead">Save this for the next time you compare e-bike batteries.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      Battery University, BU-302 "Series and Parallel Battery Configurations"<br>
+      Example pack (10S4P, 3.4 Ah cells) is illustrative arithmetic, not a specific product.
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

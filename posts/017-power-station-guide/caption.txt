@@ -1,0 +1,13 @@
+Buying a portable power station? Check these 5 things first. 🔌⛺
+
+1. Capacity (Wh) = how long. Rough runtime: Wh × 0.8 ÷ device watts. 1,000 Wh × 0.8 ÷ 60 W ≈ 13 hours
+2. Output (W) = what it can run at once. Fridges, freezers and AC units need extra power to start, so check the surge rating too
+3. Chemistry: LFP typically lasts more full cycles than NMC (~600 vs ~300 to 70% capacity in Battery University's estimates). Check the rated cycle life
+4. Safety testing: in the US, UL 2743 is the standard for portable power packs
+5. Travel: lithium-ion batteries over 160 Wh are forbidden on passenger planes (FAA), so most power stations can't fly
+
+Save this for your next power station.
+
+Sources are on the last slide.
+
+#powerstation #portablepower #camping #emergencypreparedness #batterytips

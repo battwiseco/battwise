@@ -1,0 +1,16 @@
+Does dark mode really save a lot of battery? Mostly myth. 🌙
+
+Purdue University researchers measured it on OLED Android phones:
+• Indoors at 30–50% brightness: only 3–9% saved
+• Outdoors at 100% brightness: 39–47% saved
+• Lowering brightness from 100% to 50% cut the OLED screen's power draw by about 10×, dark or light
+
+It only helps on OLED screens, where dark pixels use less power. On LCD, one backlight lights everything.
+
+What to do: keep auto-brightness on, use dark mode outdoors in bright light, and if you like it for your eyes, use it. It won't cost you battery.
+
+Send this to the friend who swears by dark mode.
+
+Sources are on the last slide.
+
+#darkmode #phonebattery #batterylife #smartphonetips #techmyths

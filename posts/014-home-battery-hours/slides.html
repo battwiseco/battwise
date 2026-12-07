@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 014 — How long can a home battery run your house?</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .big { font-family: "Space Grotesk"; font-weight: 700; font-size: 220px; line-height: 1; letter-spacing: -0.04em; color: #1FD6B4; }
+  .big small { font-size: 90px; }
+  .calc { font-family: "Space Grotesk"; font-weight: 700; font-size: 54px; letter-spacing: -0.02em; }
+  .calc .eq { color: #B6F55A; }
+  .day { display: flex; height: 120px; border-radius: 22px; overflow: hidden; border: 3px solid rgba(234,248,243,.25); }
+  .day div { display: flex; align-items: center; justify-content: center; font-family: "Space Grotesk"; font-weight: 700; font-size: 32px; }
+  .hours { display: flex; justify-content: space-between; font-size: 26px; color: var(--muted); margin-top: -26px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .two .card { padding: 34px 28px; }
+  .two .card b { display: block; font-family: "Space Grotesk"; font-size: 64px; line-height: 1; color: #1FD6B4; margin-bottom: 14px; }
+  .two .card span { font-size: 32px; line-height: 1.35; display: block; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">By the numbers</span>
+    <h1>How long can one home battery <span class="hl">run your house?</span></h1>
+    <p class="lead">Two numbers decide it, and most people only look at one. Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · Capacity -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The battery</span>
+    <p class="big">13.5 <small>kWh</small></p>
+    <h2>Stored in one popular home battery.</h2>
+    <p class="small">Tesla Powerwall 3, energy capacity from the manufacturer's spec sheet. Used here as one common example, not a recommendation.</p>
+  </div>
+</section>
+
+<!-- 3 · The house -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The house</span>
+    <p class="big">10,791 <small>kWh</small></p>
+    <h2>Bought by the average US home in a year.</h2>
+    <p class="calc"><span class="eq">≈ 899 kWh a month ≈ 30 kWh a day</span></p>
+    <p class="small">US EIA, 2022. Ranges from 6,178 kWh (Hawaii) to 14,774 kWh (Louisiana).</p>
+  </div>
+</section>
+
+<!-- 4 · Result -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Do the math</span>
+    <h2>About <span class="hl">11 hours</span> of average use.</h2>
+    <div class="day">
+      <div style="width:46%;background:#1FD6B4;color:#07131F">≈ 11 h</div>
+      <div style="width:54%;background:rgba(234,248,243,.08);color:#9CBACB">rest of the day</div>
+    </div>
+    <div class="hours"><span>0 h</span><span>12 h</span><span>24 h</span></div>
+    <p class="calc">13.5 kWh ÷ 1.23 kW <span class="eq">≈ 11 h</span></p>
+    <p class="small">1.23 kW = 10,791 kWh ÷ 8,760 hours, the average draw of that home. Real homes swing well above and below it.</p>
+  </div>
+</section>
+
+<!-- 5 · kW vs kWh -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The second number</span>
+    <h2>kWh is <span class="hl">how long.</span> kW is <span class="hl">how much at once.</span></h2>
+    <div class="two">
+      <div class="card"><b>13.5 kWh</b><span>The size of the tank.</span></div>
+      <div class="card"><b>11.5 kW</b><span>The fastest it can pour, continuously.</span></div>
+    </div>
+    <p class="lead">Run it flat out at 11.5 kW and 13.5 kWh is gone in <b>just over an hour.</b></p>
+  </div>
+</section>
+
+<!-- 6 · Stretch it -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">In a power cut</span>
+    <h2>Fewer appliances = <span class="hl">more hours.</span></h2>
+    <ul class="list">
+      <li><span class="n">1</span><span>Hours = stored kWh ÷ what's running (kW).</span></li>
+      <li><span class="n">2</span><span>Big loads like heating, AC and ovens drain it fastest.</span></li>
+      <li><span class="n">3</span><span>Solar panels can refill it during the day.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7 · Takeaway + sources -->
+<section class="slide">
+  <div class="body" style="gap:30px">
+    <span class="tag">The takeaway</span>
+    <h2>One 13.5 kWh battery ≈ <span class="hl">half a day</span> for an average US home. Less if you run everything.</h2>
+    <p class="lead">Save this before you compare home batteries.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      U.S. EIA, "How much electricity does an American home use?" (2022 data)<br>
+      Tesla, Powerwall specifications (Powerwall 3: 13.5 kWh, 11.5 kW continuous)<br>
+      Arithmetic: 10,791 ÷ 8,760 h = 1.23 kW; 13.5 ÷ 1.23 ≈ 11 h; 13.5 ÷ 11.5 ≈ 1.2 h
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

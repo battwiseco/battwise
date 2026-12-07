@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 013 — Does dark mode save battery?</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .big { font-family: "Space Grotesk"; font-weight: 700; font-size: 220px; line-height: 1; letter-spacing: -0.04em; }
+  .big.t { color: #1FD6B4; } .big.w { color: #FFC933; }
+  .px { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .px .card { text-align: center; padding: 34px 20px; }
+  .px .card b { display: block; font-family: "Space Grotesk"; font-size: 46px; margin-bottom: 10px; }
+  .px .card span { font-size: 30px; color: var(--muted); line-height: 1.35; display: block; }
+  .vs { display: flex; flex-direction: column; gap: 22px; }
+  .vs .row { display: flex; align-items: center; gap: 24px; font-size: 34px; }
+  .vs .bar { height: 64px; border-radius: 14px; }
+  .vs .lbl { width: 300px; flex: none; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">Myth or fact?</span>
+    <h1>Dark mode <span class="hl">saves a lot</span> of battery.</h1>
+    <p class="lead">Everyone says it. A university lab measured it. The answer depends on one setting. Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · OLED only -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">First: your screen type</span>
+    <h2>It only helps on <span class="hl">OLED</span> screens.</h2>
+    <div class="px">
+      <div class="card"><b class="hl">OLED</b><span>Each pixel makes its own light. Dark pixels use less power.</span></div>
+      <div class="card"><b>LCD</b><span>One backlight lights the whole screen, dark or not.</span></div>
+    </div>
+    <p class="small">Most phones from after 2017 likely have OLED, according to the researchers.</p>
+  </div>
+</section>
+
+<!-- 3 · Indoors -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Normal use, indoors</span>
+    <p class="big t">3–9%</p>
+    <h2>That's all dark mode saved at 30–50% brightness.</h2>
+    <p class="small">Purdue University, 6 popular apps on 4 OLED Android phones. Auto-brightness indoors usually sits around 30–40%.</p>
+  </div>
+</section>
+
+<!-- 4 · Bright sun -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Outside, full brightness</span>
+    <p class="big w">39–47%</p>
+    <h2>Saved at <span class="hl">100% brightness.</span></h2>
+    <p class="lead">On a sunny day auto-brightness cranks the screen up. That's when dark mode really pays off.</p>
+  </div>
+</section>
+
+<!-- 5 · Brightness is the big knob -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The bigger knob</span>
+    <h2>Brightness matters <span class="hl">more</span> than color.</h2>
+    <p class="lead">Going from 100% to 50% brightness cut the OLED screen's power draw by about <b>10×</b>, dark or light.</p>
+    <div class="vs">
+      <div class="row"><span class="lbl">Light mode, 20%</span><div class="bar" style="width:300px;background:#1FD6B4"></div></div>
+      <div class="row"><span class="lbl">Dark mode, 50%</span><div class="bar" style="width:300px;background:#B6F55A"></div></div>
+    </div>
+    <p class="small">Same power draw in one test (Google News app, Pixel 5).</p>
+  </div>
+</section>
+
+<!-- 6 · What to do -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">What to actually do</span>
+    <ul class="list">
+      <li><span class="n">1</span><span>Keep <b>auto-brightness</b> on, and don't max it out indoors.</span></li>
+      <li><span class="n">2</span><span>Use dark mode <b>outdoors</b> in bright light, where it saves the most.</span></li>
+      <li><span class="n">3</span><span>Like dark mode for your eyes? Use it. It won't cost you battery.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7 · Verdict + sources -->
+<section class="slide">
+  <div class="body" style="gap:30px">
+    <span class="tag">The verdict</span>
+    <h2>Mostly myth. A few % indoors, <span class="hl">big savings in bright sun.</span></h2>
+    <p class="lead">Send this to the friend who swears by dark mode.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      Purdue University News, "Dark mode may not save your phone's battery life as much as you think" (2021)<br>
+      Dash &amp; Hu, "How much battery does dark mode save?", ACM MobiSys 2021<br>
+      Purdue ECE, "Shedding light on dark mode to save energy" (2022)
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

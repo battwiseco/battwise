@@ -1,0 +1,16 @@
+How long can one home battery run your whole house? About half a day. 🏠🔋
+
+The numbers:
+• One popular home battery (Tesla Powerwall 3) stores 13.5 kWh
+• The average US home bought 10,791 kWh of electricity in 2022, about 30 kWh a day (EIA)
+• Average draw: 10,791 kWh ÷ 8,760 h ≈ 1.23 kW → 13.5 kWh lasts about 11 hours
+
+The second number is power: kWh is how long, kW is how much at once. Run that battery flat out at 11.5 kW and it's empty in just over an hour.
+
+In a power cut, run only what you need, and it lasts much longer.
+
+Save this before you compare home batteries.
+
+Sources are on the last slide.
+
+#homebattery #solarpower #energystorage #backuppower #batterytips

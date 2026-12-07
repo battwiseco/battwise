@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 017 — How to pick a portable power station</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .calc { font-family: "Space Grotesk"; font-weight: 700; font-size: 54px; letter-spacing: -0.02em; }
+  .calc .eq { color: #1FD6B4; }
+  table.t { width: 100%; border-collapse: collapse; font-size: 36px; }
+  table.t td { padding: 20px 10px; border-bottom: 2px solid rgba(234,248,243,.14); }
+  table.t td:last-child { text-align: right; font-family: "Space Grotesk"; font-weight: 700; }
+  table.t th { text-align: left; font-size: 28px; color: var(--muted); font-weight: 500; padding: 0 10px 10px; }
+  table.t th:last-child { text-align: right; }
+  .ok { color: #1FD6B4; } .mid { color: #FFC933; } .no { color: #FF8A6B; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">Buying guide</span>
+    <h1>Buying a power station? <span class="hl">Check these 5 things.</span></h1>
+    <p class="lead">For camping, power cuts or the van. The biggest number on the box isn't the whole story. Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · Wh runtime -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 1 · Capacity (Wh)</span>
+    <h2>Wh tells you <span class="hl">how long.</span> Plan on ~80% of it.</h2>
+    <p class="calc">Hours ≈ Wh × 0.8 ÷ device W</p>
+    <p class="calc"><span class="eq">1,000 Wh × 0.8 ÷ 60 W ≈ 13 h</span></p>
+    <p class="lead">Converting battery power to wall-socket power loses some energy, so you never get the full label.</p>
+    <p class="small">0.8 is a manufacturer's rule of thumb for steady loads like laptops and fans.</p>
+  </div>
+</section>
+
+<!-- 3 · Output W -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 2 · Output (W)</span>
+    <h2>Watts tell you <span class="hl">what it can run</span> at once.</h2>
+    <p class="lead">Add up the watts of everything you'll plug in together. The station's continuous output must be higher.</p>
+    <p class="small">Fridges, freezers and air conditioners pull extra power to start, and runtime is harder to predict. Check the surge (peak) rating too.</p>
+  </div>
+</section>
+
+<!-- 4 · Chemistry -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 3 · Battery chemistry</span>
+    <h2><span class="hl">LFP</span> lasts more cycles.</h2>
+    <table class="t">
+      <tr><th>Full cycles to 70% capacity</th><th>approx.</th></tr>
+      <tr><td><span class="ok">LFP (LiFePO4)</span></td><td>~600</td></tr>
+      <tr><td><span class="mid">NMC</span></td><td>~300</td></tr>
+    </table>
+    <p class="small">Battery University estimates at 100% depth of discharge. Shallower cycles last far longer for both. Real products vary, so check the rated cycle life on the spec sheet.</p>
+  </div>
+</section>
+
+<!-- 5 · Safety -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 4 · Safety testing</span>
+    <h2>Look for <span class="hl">UL 2743.</span></h2>
+    <p class="lead">That's the US safety standard for portable power packs: batteries in an enclosure, meant as a power source when the grid isn't available.</p>
+    <p class="small">Not to be confused with UL 2056, which covers phone power banks.</p>
+  </div>
+</section>
+
+<!-- 6 · Flying -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 5 · Travel</span>
+    <h2>Most power stations <span class="warn">can't fly.</span></h2>
+    <table class="t">
+      <tr><td><span class="ok">Up to 100 Wh</span></td><td>Allowed</td></tr>
+      <tr><td><span class="mid">101–160 Wh</span></td><td>Airline approval</td></tr>
+      <tr><td><span class="no">Over 160 Wh</span></td><td>Forbidden</td></tr>
+    </table>
+    <p class="small">FAA limits for lithium-ion batteries on passenger aircraft (US). A typical power station is several hundred Wh or more, so plan to drive it.</p>
+  </div>
+</section>
+
+<!-- 7 · Checklist + sources -->
+<section class="slide">
+  <div class="body" style="gap:30px">
+    <span class="tag">Quick checklist</span>
+    <h2>Enough Wh · enough W (and surge) · LFP for long life · <span class="hl">UL 2743 tested.</span></h2>
+    <p class="lead">Save this for your next power station.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      Jackery FAQ, "How can I estimate the runtime of my portable power station?"<br>
+      Battery University, BU-808 "How to Prolong Lithium-based Batteries" (Table 2)<br>
+      UL Solutions, "Portable Power Pack Testing" (UL 2743)<br>
+      FAA PackSafe, "Lithium Batteries" (49 CFR 175.10)
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

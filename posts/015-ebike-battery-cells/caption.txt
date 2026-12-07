@@ -1,0 +1,14 @@
+Your e-bike battery is dozens of small batteries in one box. Here's how they're wired. 🚲⚡
+
+• One Li-ion cell ≈ 3.6 V
+• Series (S) adds volts: 10 cells × 3.6 V = 36 V. Most e-bikes run 36 V, some 48 V
+• Parallel (P) adds amp-hours: 4 × 3.4 Ah = 13.6 Ah
+• "10S4P" = 40 cells. 36 V × 13.6 Ah ≈ 490 Wh, the real energy in the pack
+
+The catch: a pack is only as strong as its weakest cell. That's why packs use matched cells, a BMS watches them, and worn packs are usually replaced as a whole.
+
+Save this for the next time you compare e-bike batteries.
+
+Sources are on the last slide.
+
+#ebike #ebikebattery #lithiumion #howitworks #electricbike
