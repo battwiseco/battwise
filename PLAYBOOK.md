@@ -10,14 +10,23 @@ A battery engineer reviews each weekly batch.
 |---|---|---|
 | Mon | Carousel | Myth or fact |
 | Tue | Reel (15–35 s) | By the numbers |
-| Wed | Carousel | How it works |
+| Wed | Reel | How it works (animated explainer) |
 | Thu | Reel | Myth or fact |
 | Fri | Carousel | Buying guide (once a month: news breakdown) |
 
-Weeks 1–2: these 4–5 posts only. Later weeks may add a Saturday story (poll/quiz) once stories are supported by the pipeline.
+From 21 Dec 2026: 3 Reels + 2 carousels a week. Reels are what reaches non-followers; carousels earn saves.
 
 Pillars and goals: Myth or fact → shares (DM) · How it works → saves · Buying guide → saves (+ affiliate later) · By the numbers → watch time · News breakdown → trust.
 Topics span phone, laptop, e-bike, EV, home storage, power stations. Never repeat a topic already in `posts/registry.csv`.
+
+## Growth rules (organic only; owner decision 2026-12-08: no ads)
+
+- **Reels first 1.5 s:** a bold on-screen claim or question with a number in it, no logo intro. Example: "Your charger wastes 0.1 W. Here's why that's nothing."
+- **Length 15–25 s** when the topic allows it (shorter means more people finish it). The last scene should loop cleanly back into the hook.
+- **One share trigger per post:** a surprising number, a myth people still believe, or a "send this to…" line aimed at a specific person (e-bike rider, EV owner, frequent flyer). DM shares are what most expands reach.
+- **Instagram search (SEO):** the caption's first line and the on-screen title use the words people actually search ("phone battery health", "e-bike battery", "EV range"). Write them naturally, never stuffed. 3–5 specific hashtags, no generic ones like #love or #instagood.
+- **Timely hooks:** tie posts to the season (winter cold, holiday travel, Black Friday deals, summer heat) when it fits honestly.
+- **Never:** buying followers, likes or views; engagement pods; follow/unfollow; automated likes, comments, follows or DMs. These break Instagram's terms, lower reach, and this account's Meta portfolio was already restricted once (2 Dec 2026) for "automation". Engaging with other accounts is done by hand, by the owner (see `growth/ENGAGEMENT.md`).
 
 ## Hard rules (check every post)
 
