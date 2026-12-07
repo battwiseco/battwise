@@ -7,8 +7,8 @@ repo = "battwiseco/battwise"
 raw = lambda d, p: f"https://raw.githubusercontent.com/{repo}/{sha}/posts/{d}/{p}"
 blob = lambda d, p: f"https://github.com/{repo}/blob/{sha}/posts/{d}/{p}"
 
-out = ["Haftalık onay paketi. Hepsi uygunsa bu issue'ya **onay** yaz; gönderiler kuyruğa girer ve issue kapanır.",
-       "Düzeltme varsa gönderi numarasıyla yaz (örn. `003 slayt 6 çıksın`); bir sonraki oturumda uygulanır.", "",
+out = ["Haftalık inceleme paketi. Gönderiler **zaten kuyrukta** ve planlanan saatte otomatik paylaşılır; onay gerekmez.",
+       "Düzeltme varsa paylaşım saatinden önce gönderi numarasıyla Claude'a söyle (örn. `003 slayt 6 çıksın`). Ses yoksa olduğu gibi paylaşılır.", "",
        f"<!-- posts: {' '.join(names)} -->", ""]
 for name in names:
     d = ROOT / "posts" / name
