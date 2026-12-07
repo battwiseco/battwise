@@ -2,9 +2,14 @@
   "id": "009",
   "type": "reel",
   "publish_at": "2026-12-08T18:30:00+03:00",
-  "status": "draft",
+  "status": "approved",
   "caption_file": "caption.txt",
-  "media": ["out/reel.mp4"],
+  "media": [
+    "out/reel.mp4"
+  ],
   "cover": "out/cover.jpg",
-  "render": {"composition": "009-ev-battery-wear", "cover_frame": 60}
+  "render": {
+    "composition": "009-ev-battery-wear",
+    "cover_frame": 60
+  }
 }

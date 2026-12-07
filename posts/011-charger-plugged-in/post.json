@@ -2,9 +2,14 @@
   "id": "011",
   "type": "reel",
   "publish_at": "2026-12-10T18:30:00+03:00",
-  "status": "draft",
+  "status": "approved",
   "caption_file": "caption.txt",
-  "media": ["out/reel.mp4"],
+  "media": [
+    "out/reel.mp4"
+  ],
   "cover": "out/cover.jpg",
-  "render": {"composition": "011-charger-plugged-in", "cover_frame": 160}
+  "render": {
+    "composition": "011-charger-plugged-in",
+    "cover_frame": 160
+  }
 }
