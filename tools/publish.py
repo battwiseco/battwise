@@ -131,7 +131,16 @@ def main():
             due.append((pj, meta))
     if os.environ.get("CHECK_ONLY") == "1":
         uid, username = whoami()
-        print(f"token ok: @{username} (ig id {uid}), {len(due)} post(s) due"); return
+        print(f"token ok: @{username} (ig id {uid}), {len(due)} post(s) due")
+        try:  # who issued the token (never prints the token itself)
+            d = call("GET", "debug_token", input_token=TOKEN).get("data", {})
+            print(f"token info: type={d.get('type')} app_id={d.get('app_id')} user_id={d.get('user_id')} "
+                  f"expires_at={d.get('expires_at')} scopes={','.join(d.get('scopes', []))}")
+            me = call("GET", "me", fields="id,name")
+            print(f"token owner: {me.get('name')} (id {me.get('id')})")
+        except Exception as e:
+            print(f"token info unavailable: {e}")
+        return
     if not due:
         print("nothing due"); return
     if not TOKEN or not BASE:
