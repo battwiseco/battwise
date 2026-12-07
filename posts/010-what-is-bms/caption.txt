@@ -1,0 +1,15 @@
+Every lithium battery has a tiny bodyguard. It's called the BMS. 🛡️🔋
+
+The battery management system is a small circuit that watches voltage, current and temperature nonstop. It has three main jobs:
+
+1. Protect: if a limit is crossed or a fault shows up, it disconnects the battery.
+2. Fuel gauge: it counts the charge going in and out and turns that into your battery %. That's an estimate, which is why the number can jump.
+3. Health check: it tracks how much the battery can still hold and flags trouble like heat or unbalanced cells.
+
+Bonus: some EVs keep a hidden buffer and widen it as the pack ages, so the range you see shrinks more slowly.
+
+Save this for the next time your battery % does something weird.
+
+Sources are on the last slide.
+
+#batterymanagementsystem #bms #lithiumion #batteryhealth #howitworks

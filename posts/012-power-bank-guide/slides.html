@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 012 — How to pick a power bank</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .calc { font-family: "Space Grotesk"; font-weight: 700; font-size: 58px; letter-spacing: -0.02em; }
+  .calc .eq { color: #1FD6B4; }
+  table.t { width: 100%; border-collapse: collapse; font-size: 36px; }
+  table.t td { padding: 20px 10px; border-bottom: 2px solid rgba(234,248,243,.14); }
+  table.t td:last-child { text-align: right; font-family: "Space Grotesk"; font-weight: 700; }
+  .ok { color: #1FD6B4; } .mid { color: #FFC933; } .no { color: #FF8A6B; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">Buying guide</span>
+    <h1>Before you buy a power bank, <span class="hl">read this.</span></h1>
+    <p class="lead">The big number on the box isn't the one that matters most. 5 checks. Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · mAh vs Wh -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 1 · Real capacity</span>
+    <h2>Look for <span class="hl">Wh,</span> not just mAh.</h2>
+    <p class="calc">Wh = V × Ah</p>
+    <p class="calc"><span class="eq">10,000 mAh × 3.7 V ≈ 37 Wh</span></p>
+    <p class="lead">mAh only means something with a voltage. Watt-hours is the actual energy, and it's what airlines check.</p>
+    <p class="small">Most power banks rate mAh at the cell voltage, about 3.6–3.7 V.</p>
+  </div>
+</section>
+
+<!-- 3 · You get less -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 2 · What reaches your phone</span>
+    <h2>You'll get <span class="warn">less</span> than the label says.</h2>
+    <p class="lead">The cells sit at about 3.7 V, but USB-C delivers 5 V or more. Converting up costs energy, and some is lost as heat.</p>
+    <p class="small">So a 10,000 mAh bank will not charge a 5,000 mAh phone twice. Look for a "rated capacity" in Wh or mAh at 5 V, which is closer to what you actually get.</p>
+  </div>
+</section>
+
+<!-- 4 · Speed -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 3 · Speed</span>
+    <h2>Match the <span class="hl">watts</span> your device can take.</h2>
+    <p class="lead">Look for USB-C with USB Power Delivery (USB-PD), and an output at least as high as your device's own charger.</p>
+    <p class="small">Example: Apple lists 20 W to 60 W USB-PD adapters for fast charging, depending on the iPhone model. Laptops usually need far more than phones.</p>
+  </div>
+</section>
+
+<!-- 5 · Flying -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 4 · Flying with it</span>
+    <h2>Carry-on only. <span class="warn">Never</span> in checked bags.</h2>
+    <table class="t">
+      <tr><td><span class="ok">Up to 100 Wh</span></td><td>Allowed</td></tr>
+      <tr><td><span class="mid">101–160 Wh</span></td><td>Airline OK, max 2</td></tr>
+      <tr><td><span class="no">Over 160 Wh</span></td><td>Forbidden</td></tr>
+    </table>
+    <p class="small">100 Wh ≈ 27,000 mAh at 3.7 V. FAA rules (US); many airlines are stricter, so check yours before you fly.</p>
+  </div>
+</section>
+
+<!-- 6 · Safety -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Check 5 · Safety</span>
+    <h2>Pay for <span class="hl">tested</span> cells.</h2>
+    <ul class="list">
+      <li><span class="n">1</span><span>Look for safety testing. In the US, UL 2056 is the standard written for power banks.</span></li>
+      <li><span class="n">2</span><span>Skip no-name banks with huge mAh at a tiny price.</span></li>
+      <li><span class="n">3</span><span>Swollen, hot or damaged? Stop using it and recycle it properly.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7 · Summary + sources -->
+<section class="slide">
+  <div class="body" style="gap:30px">
+    <span class="tag">Quick checklist</span>
+    <h2>Wh on the label · USB-C PD · enough watts · under 100 Wh to fly · <span class="hl">safety tested.</span></h2>
+    <p class="lead">Save this for your next power bank, or send it to someone shopping for gifts.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      FAA PackSafe, "Lithium Batteries" (49 CFR 175.10)<br>
+      Apple Support, "Fast charge your iPhone"<br>
+      UL Solutions, "UL 2056 Standard for Power Banks"
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

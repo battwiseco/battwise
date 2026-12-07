@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 010 — What a BMS does</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .sense { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .sense .card { text-align: center; padding: 36px 20px; }
+  .sense .card b { display: block; font-family: "Space Grotesk"; font-size: 92px; line-height: 1; color: #1FD6B4; }
+  .sense .card span { display: block; font-size: 32px; margin-top: 14px; color: var(--muted); }
+  .gauge { display: flex; height: 110px; border-radius: 22px; overflow: hidden; border: 3px solid rgba(234,248,243,.25); }
+  .gauge div { display: flex; align-items: center; justify-content: center; font-family: "Space Grotesk"; font-weight: 700; font-size: 30px; }
+  .ok { color: #1FD6B4; } .hot { color: #FF8A6B; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">How it works</span>
+    <h1>Every lithium battery has a <span class="hl">tiny bodyguard.</span></h1>
+    <p class="lead">It's called the BMS, the battery management system. Here's what it does all day. Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · What it watches -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">What it is</span>
+    <h2>A small circuit that <span class="hl">watches the cells</span> nonstop.</h2>
+    <div class="sense">
+      <div class="card"><b>V</b><span>Voltage</span></div>
+      <div class="card"><b>A</b><span>Current</span></div>
+      <div class="card"><b>°C</b><span>Temperature</span></div>
+    </div>
+    <p class="small">Phone, laptop, e-bike, EV: the basic job is the same. Only the size changes.</p>
+  </div>
+</section>
+
+<!-- 3 · Job 1 protect -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Job 1 · Protect</span>
+    <h2>Something out of range? It <span class="warn">cuts the battery off.</span></h2>
+    <p class="lead">Charging or discharging, if a set limit is crossed or a fault shows up, the BMS disconnects the battery.</p>
+    <p class="small">That's why a device can shut down "early" in the cold or refuse to charge when it's too hot. It's protecting the cells.</p>
+  </div>
+</section>
+
+<!-- 4 · Job 2 fuel gauge -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Job 2 · Fuel gauge</span>
+    <h2>Your battery % is <span class="hl">an estimate,</span> not a measurement.</h2>
+    <p class="lead">The BMS counts the charge flowing in and out, like a meter on a pipe, and turns that into a percentage.</p>
+    <p class="small">Small counting errors add up over time. A full charge or full discharge gives it a clean reference point, which is why the % can jump after one.</p>
+  </div>
+</section>
+
+<!-- 5 · Job 3 health -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Job 3 · Health check</span>
+    <h2>It tracks how much the battery <span class="hl">can still hold.</span></h2>
+    <div class="gauge">
+      <div style="width:62%;background:#1FD6B4;color:#07131F">Stored</div>
+      <div style="width:24%;background:rgba(234,248,243,.10)">Empty</div>
+      <div style="width:14%;background:rgba(255,138,107,.35)">Lost</div>
+    </div>
+    <p class="lead">As a battery ages, part of it is permanently lost. That's what your "battery health" number tries to show.</p>
+    <p class="small">It also flags trouble: high temperature, cells drifting out of balance, or a gauge that needs to recalibrate.</p>
+  </div>
+</section>
+
+<!-- 6 · EV trick -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The EV trick</span>
+    <h2>Some EVs keep a <span class="hl">hidden buffer</span> and slowly release it.</h2>
+    <p class="lead">A new pack may not use its full range. As capacity fades, the BMS widens the window, so the range you see shrinks more slowly.</p>
+    <p class="small">How big the buffer is depends on the car maker.</p>
+  </div>
+</section>
+
+<!-- 7 · Verdict + sources -->
+<section class="slide">
+  <div class="body" style="gap:34px">
+    <span class="tag">The takeaway</span>
+    <h2>The cells store the energy. The BMS <span class="hl">keeps them safe</span> and tells you what's left.</h2>
+    <p class="lead">Save this for the next time your battery % does something weird.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      Battery University, BU-908 "Battery Management System (BMS)"<br>
+      Battery University, BU-410 "Charging at High and Low Temperatures"
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+Before you buy a power bank, read this. The big mAh number on the box isn't the one that matters most. 🔋
+
+5 checks:
+1. Real capacity: look for watt-hours (Wh). Wh = V × Ah, so 10,000 mAh at 3.7 V ≈ 37 Wh.
+2. Expect less than the label. Converting 3.7 V cells up to USB voltage costs energy.
+3. Speed: USB-C with USB Power Delivery, and at least the watts your device's own charger has.
+4. Flying: carry-on only. Up to 100 Wh is allowed; 101–160 Wh needs airline approval (max 2); over 160 Wh is forbidden (FAA). Many airlines are stricter, so check yours.
+5. Safety: look for safety testing (in the US, UL 2056 is the power bank standard) and skip no-name banks with huge mAh at a tiny price.
+
+Save this for your next power bank, or send it to someone shopping for gifts.
+
+Sources are on the last slide.
+
+#powerbank #portablecharger #travelgadgets #batterytips #usbc

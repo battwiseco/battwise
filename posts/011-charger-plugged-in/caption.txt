@@ -1,0 +1,17 @@
+Does a charger left in the wall waste a lot of electricity? Myth. 🔌
+
+In the US, efficiency rules (DOE Level VI) cap how much a charger may draw with nothing connected:
+• Chargers up to 49 W (most phone chargers): 0.1 W
+• Bigger ones, like laptop bricks: 0.21 W
+
+0.1 W × 8,760 hours = under 1 kWh a year. That's about what a 10 W LED bulb uses in 4 days.
+
+The real reasons to unplug a charger: it's damaged, it gets hot with nothing connected, or it's a cheap no-name one.
+
+Send this to the person who unplugs everything.
+
+Source: US DOE energy conservation standards for external power supplies, 10 CFR 430.32(w).
+
+🎙️ AI voiceover.
+
+#phonecharger #energysaving #techmyths #electricity #charging
