@@ -1,8 +1,8 @@
 {
   "id": "009",
   "type": "reel",
-  "publish_at": "2026-12-08T18:30:00+03:00",
-  "status": "failed",
+  "publish_at": "2026-12-19T18:30:00+03:00",
+  "status": "approved",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -12,5 +12,5 @@
     "composition": "009-ev-battery-wear",
     "cover_frame": 60
   },
-  "error": "video upload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "previous_error": "video upload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
 }

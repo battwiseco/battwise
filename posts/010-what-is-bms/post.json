@@ -1,8 +1,8 @@
 {
   "id": "010",
   "type": "carousel",
-  "publish_at": "2026-12-09T18:30:00+03:00",
-  "status": "failed",
+  "publish_at": "2026-12-12T18:30:00+03:00",
+  "status": "approved",
   "caption_file": "caption.txt",
   "media": [
     "out/01.jpg",
@@ -13,5 +13,5 @@
     "out/06.jpg",
     "out/07.jpg"
   ],
-  "error": "POST 17841412466833802/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\"error_user_title\":\"eylem engellendi\",\"fbtrace_id\":\"AOJlFlD-pvPOaqP7Yntr8FN\"}}"
+  "previous_error": "POST 17841412466833802/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\"error_user_title\":\"eylem engellendi\",\"fbtrace_id\":\"AOJlFlD-pvPOaqP7Yntr8FN\"}}"
 }

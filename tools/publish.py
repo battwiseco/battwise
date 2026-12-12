@@ -14,6 +14,11 @@ Env:
   IG_EXPECT_USER    safety check, must match the account username (default battwise.co)
   GRAPH_VERSION     e.g. v24.0
   DRY_RUN=1         print what would happen, publish nothing
+
+Retries: if Meta blocks the action (error subcode 2207051, "action blocked") or reports a
+transient/processing error, the post stays "approved" with a retry_after time (RETRY_HOURS later)
+instead of failing at once, up to MAX_ATTEMPTS tries. After a block, the run stops trying other
+posts so we never hammer the API while the account is restricted.
 """
 import datetime as dt, json, os, pathlib, sys, time, urllib.parse, urllib.request, urllib.error
 
@@ -26,6 +31,10 @@ VER = os.environ.get("GRAPH_VERSION", "v27.0")
 IG_USER_ID = os.environ.get("IG_USER_ID", "")
 DRY = os.environ.get("DRY_RUN") == "1"
 MODE = os.environ.get("IG_API", "unified")
+MAX_ATTEMPTS = int(os.environ.get("MAX_ATTEMPTS", "3"))
+RETRY_HOURS = float(os.environ.get("RETRY_HOURS", "4"))
+BLOCK_MARKERS = ("2207051", "action blocked", "eylem engellendi")
+TRANSIENT_MARKERS = ('"is_transient":true', "ProcessingFailedError", "-> 500", "-> 502", "-> 503", "timed out")
 API = f"https://graph.{'instagram' if MODE == 'instagram' else 'facebook'}.com/{VER}"
 
 
@@ -127,6 +136,9 @@ def main():
     for pj in sorted(POSTS.glob("*/post.json")):
         meta = json.loads(pj.read_text(encoding="utf-8"))
         when = dt.datetime.fromisoformat(meta["publish_at"])
+        retry = meta.get("retry_after")
+        if retry and dt.datetime.fromisoformat(retry) > now:
+            continue
         if meta.get("status") == "approved" and when <= now:
             due.append((pj, meta))
     if os.environ.get("CHECK_ONLY") == "1":
@@ -154,10 +166,29 @@ def main():
         try:
             mid, link = publish(pj.parent, meta, uid)
             meta.update(status="published", media_id=mid, permalink=link, published_at=now.isoformat(timespec="seconds"))
+            for k in ("retry_after", "error"):
+                meta.pop(k, None)
             print("  ok", link)
         except Exception as e:  # keep going with other posts, fail the run at the end
-            meta.update(status="failed", error=str(e)[:500])
-            print("  FAILED", e); failed = True
+            err = str(e)
+            blocked = any(m in err for m in BLOCK_MARKERS)
+            attempts = meta.get("attempts", 0) + 1
+            meta["attempts"] = attempts
+            meta["error"] = err[:500]
+            if (blocked or any(m in err for m in TRANSIENT_MARKERS)) and attempts < MAX_ATTEMPTS:
+                retry = now + dt.timedelta(hours=RETRY_HOURS)
+                meta["retry_after"] = retry.isoformat(timespec="seconds")
+                print(f"  {'BLOCKED' if blocked else 'TRANSIENT'} (attempt {attempts}/{MAX_ATTEMPTS}), retry after {meta['retry_after']}: {e}")
+            else:
+                meta["status"] = "failed"
+                meta.pop("retry_after", None)
+                print("  FAILED", e)
+            failed = True
+            pj.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            if blocked:
+                print("  account is blocked right now; not trying other posts in this run")
+                break
+            continue
         pj.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     if failed:
         sys.exit(1)
