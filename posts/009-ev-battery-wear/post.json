@@ -1,7 +1,7 @@
 {
   "id": "009",
   "type": "reel",
-  "publish_at": "2026-12-19T18:30:00+03:00",
+  "publish_at": "2026-12-12T10:52:00+03:00",
   "status": "approved",
   "caption_file": "caption.txt",
   "media": [
@@ -13,5 +13,5 @@
     "cover_frame": 60
   },
   "previous_error": "video upload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "note": "video upload failed on 2026-12-08 and the post is not on the profile (checked 2026-12-12); re-queued"
+  "note": "video upload failed on 2026-12-08 and the post was not live; owner asked to publish now (2026-12-12)"
 }
