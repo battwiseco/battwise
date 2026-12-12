@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "Myth or fact? Store your e-bike battery fully charged over winter.",
+  "data": "Lithium-ion ages faster when it sits full. After a year at room temperature: about ninety-six percent capacity left at forty percent charge. About eighty if kept full.",
+  "bosch": "Bosch says thirty to sixty percent, somewhere between zero and twenty degrees Celsius.",
+  "where": "Take it off the bike, keep it dry, in a room with a smoke detector.",
+  "outro": "Send this to the e-bike rider putting their bike away for winter."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "A basic wireless charger can lose a quarter of its power as heat.",
+  "coil": "A coil in the pad makes a changing magnetic field.",
+  "phone": "A coil in your phone catches that field and turns it into current for the battery.",
+  "talk": "The pad only sends power once your phone identifies itself.",
+  "heat": "The lost energy becomes heat. A warm iPhone may hold charging at eighty percent.",
+  "outro": "Center your phone, skip the thick case, and send this to whoever leaves it half off the pad."
+ }
+}

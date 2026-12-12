@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "EV batteries cost ninety percent less than in two thousand eight.",
+  "data": "In two thousand eight, the US Department of Energy put it at about fourteen hundred dollars per kilowatt-hour. In twenty twenty-three: one hundred thirty-nine.",
+  "pack": "For a sixty kilowatt-hour pack, that's about eighty-five thousand dollars then. Under nine thousand now.",
+  "why": "Better chemistry, better factories, and far more batteries made.",
+  "outro": "Send this to the friend who says EV batteries cost a fortune."
+ }
+}

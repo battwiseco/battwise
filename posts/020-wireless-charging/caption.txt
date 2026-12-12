@@ -1,0 +1,17 @@
+How does wireless phone charging work, and why does it get warm? 📱⚡
+
+1. A coil in the pad makes a changing magnetic field.
+2. A coil in your phone catches it, and the phone turns it into current for the battery.
+3. The pad only sends power once your phone identifies itself, and the phone keeps adjusting the power level.
+
+Where the power goes: Battery University puts the inductive transfer of a basic low-power pad at only 75–80% efficient. The rest becomes heat. If an iPhone gets too warm, software may limit charging above 80% until it cools down.
+
+Tips: center the phone on the pad and remove thick or metal cases. Magnetic alignment (MagSafe, Qi2) helps.
+
+Send this to whoever leaves their phone half off the pad.
+
+Sources: Battery University BU-412; Apple Support "How to wirelessly charge your iPhone".
+
+🎙️ AI voiceover.
+
+#wirelesscharging #phonebattery #qi #iphonetips #howitworks

@@ -1,0 +1,17 @@
+Does leaving your laptop plugged in all day kill the battery? Half true. 💻🔌
+
+The cable isn't the problem. Sitting at 100% is. Lithium-ion is stressed when it's held at a high charge voltage for a long time, and more so when it's hot.
+
+The numbers (Battery University estimates for common Li-ion):
+• Charged to 100% (4.20 V/cell): 300–500 cycles
+• Charged to about 81% (4.06 V/cell): 600–1,000 cycles
+
+Your laptop may already handle this. Macs have Optimized Battery Charging (delays charging past 80% when it expects you to stay plugged in) and, on macOS Tahoe 26.4+ with Apple silicon, a Charge Limit from 80% to 100%. On other laptops, check the maker's battery settings for a similar limit.
+
+Keep it cool, keep the vents clear, and charge to 100% only when you need it.
+
+Send this to the coworker whose laptop never leaves the charger.
+
+Sources are on the last slide.
+
+#laptopbattery #batteryhealth #macbook #batterylife #techmyths

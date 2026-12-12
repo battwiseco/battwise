@@ -1,0 +1,13 @@
+Got a new phone or laptop? Before you buy a USB-C charger, check these 5 things. 🎁🔌
+
+1. USB-C with Power Delivery (USB PD). On an old USB-A charger, iPhone 15 and later charge at a maximum of 7.5 W (Apple).
+2. Watts: at least what the original charger gives. A higher-watt PD charger is fine, the device only takes what it needs.
+3. Cable: USB PD used to top out at 100 W (20 V, 5 A cable). PD 3.1 goes to 140, 180 and 240 W at 28, 36 and 48 V, and needs a cable rated for 240 W.
+4. Multi-port chargers share their watts, so each port can get less when you plug in two devices.
+5. Safety: look for USB-IF certified chargers and cables, and skip no-name ones promising huge watts at a tiny price.
+
+Save this, or send it to whoever just unwrapped a new phone.
+
+Sources are on the last slide.
+
+#usbc #phonecharger #laptopcharger #fastcharging #techgifts

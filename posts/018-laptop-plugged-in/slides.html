@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 018 — Does leaving your laptop plugged in kill the battery?</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .big { font-family: "Space Grotesk"; font-weight: 700; font-size: 200px; line-height: 1; letter-spacing: -0.04em; color: #B6F55A; }
+  table.t { width: 100%; border-collapse: collapse; font-size: 36px; }
+  table.t th { text-align: left; font-weight: 500; color: #9CBACB; font-size: 28px; padding: 0 10px 14px; }
+  table.t td { padding: 22px 10px; border-bottom: 2px solid rgba(234,248,243,.14); }
+  table.t td.v { font-family: "Space Grotesk"; font-weight: 700; }
+  .ok { color: #1FD6B4; } .no { color: #FF8A6B; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">Myth or fact?</span>
+    <h1>Leaving your laptop plugged in <span class="hl">kills the battery.</span></h1>
+    <p class="lead">Half true. The cable isn't the problem. Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · The real issue -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The real issue</span>
+    <h2>It's not being plugged in. It's <span class="warn">sitting at 100%.</span></h2>
+    <p class="lead">Lithium-ion is stressed when it's held at a high charge voltage for a long time, and more so when it's hot.</p>
+    <p class="small">Battery University: dwelling at full charge for an extended time can be more stressful than cycling.</p>
+  </div>
+</section>
+
+<!-- 3 · Numbers -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">By the numbers</span>
+    <h2>Stop short of full, get <span class="hl">about 2× the cycles.</span></h2>
+    <table class="t">
+      <tr><th>Charged to</th><th>Cycles</th></tr>
+      <tr><td class="no">100% (4.20 V/cell)</td><td class="v">300–500</td></tr>
+      <tr><td class="ok">~81% (4.06 V/cell)</td><td class="v">600–1,000</td></tr>
+    </table>
+    <p class="small">Battery University estimates for common cobalt-based Li-ion. Every 0.1 V lower peak voltage is said to roughly double cycle life.</p>
+  </div>
+</section>
+
+<!-- 4 · Heat -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">The worst combo</span>
+    <h2><span class="warn">Full + hot.</span> Like a laptop on a blanket, plugged in all day.</h2>
+    <p class="lead">Above 30 °C (86 °F) counts as elevated temperature for Li-ion. Keep the vents clear.</p>
+  </div>
+</section>
+
+<!-- 5 · What a Mac does -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Your laptop already knows</span>
+    <p class="big">80%</p>
+    <h2>Macs can hold the charge here.</h2>
+    <ul class="list">
+      <li><span class="n">1</span><span><b>Optimized Battery Charging</b> learns your routine and delays charging past 80%.</span></li>
+      <li><span class="n">2</span><span><b>Charge Limit</b> (macOS Tahoe 26.4+, Apple silicon): pick 80–100%.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6 · What to do -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">What to actually do</span>
+    <ul class="list">
+      <li><span class="n">1</span><span>Plugged in at a desk all day? Turn on a <b>charge limit</b> and stop worrying.</span></li>
+      <li><span class="n">2</span><span>Not a Mac? Check your laptop maker's battery settings for a similar limit.</span></li>
+      <li><span class="n">3</span><span>Keep it <b>cool</b>: hard surface, vents clear.</span></li>
+      <li><span class="n">4</span><span>Need a full charge for a trip? Charge to 100% just before you leave.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7 · Verdict + sources -->
+<section class="slide">
+  <div class="body" style="gap:30px">
+    <span class="tag">The verdict</span>
+    <h2>Half true. Plugged in is fine. <span class="hl">Sitting at 100% is what wears it.</span></h2>
+    <p class="lead">Send this to the coworker whose laptop never leaves the charger.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      Battery University, "BU-808: How to Prolong Lithium-based Batteries" (Table 4, temperature and voltage stress)<br>
+      Apple Support, "About Optimized Battery Charging and Charge Limit on Mac" (2026)
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>
