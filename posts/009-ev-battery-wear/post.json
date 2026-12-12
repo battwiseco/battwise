@@ -2,7 +2,7 @@
   "id": "009",
   "type": "reel",
   "publish_at": "2026-12-19T18:30:00+03:00",
-  "status": "hold",
+  "status": "approved",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -13,5 +13,5 @@
     "cover_frame": 60
   },
   "previous_error": "video upload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "note": "held 2026-12-12: owner reports it may already be live despite the API error; verify before re-queueing"
+  "note": "video upload failed on 2026-12-08 and the post is not on the profile (checked 2026-12-12); re-queued"
 }

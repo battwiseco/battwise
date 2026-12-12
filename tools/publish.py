@@ -119,6 +119,21 @@ def publish(post_dir, meta, uid):
     return pub["id"], info.get("permalink", "")
 
 
+def find_live(uid, caption):
+    """Return (media_id, permalink) if a recent post on the account already has this caption.
+    Meta sometimes returns an error from media_publish although the post went live."""
+    try:
+        items = call("GET", f"{uid}/media", fields="id,caption,permalink", limit=25).get("data", [])
+    except Exception as e:
+        print(f"  could not list recent media: {e}")
+        return None
+    head = caption.strip()[:120]
+    for it in items:
+        if (it.get("caption") or "").strip()[:120] == head:
+            return it["id"], it.get("permalink", "")
+    return None
+
+
 def whoami():
     if MODE == "unified":
         me = call("GET", IG_USER_ID, fields="id,username")
@@ -163,6 +178,15 @@ def main():
         print(f"publishing {pj.parent.name} ({meta['type']})")
         if DRY:
             print("  dry run, skipped"); continue
+        caption = (pj.parent / meta.get("caption_file", "caption.txt")).read_text(encoding="utf-8").strip()
+        if meta.get("attempts"):  # a previous try errored: make sure it didn't go live anyway
+            live = find_live(uid, caption)
+            if live:
+                meta.update(status="published", media_id=live[0], permalink=live[1])
+                meta.pop("retry_after", None)
+                print("  already live", live[1])
+                pj.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                continue
         try:
             mid, link = publish(pj.parent, meta, uid)
             meta.update(status="published", media_id=mid, permalink=link, published_at=now.isoformat(timespec="seconds"))
@@ -171,6 +195,15 @@ def main():
             print("  ok", link)
         except Exception as e:  # keep going with other posts, fail the run at the end
             err = str(e)
+            time.sleep(20)  # give Meta a moment, then check whether it went live despite the error
+            live = find_live(uid, caption)
+            if live:
+                meta.update(status="published", media_id=live[0], permalink=live[1],
+                            published_at=now.isoformat(timespec="seconds"), api_error=err[:300])
+                meta.pop("retry_after", None)
+                print("  API returned an error but the post is live:", live[1])
+                pj.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                continue
             blocked = any(m in err for m in BLOCK_MARKERS)
             attempts = meta.get("attempts", 0) + 1
             meta["attempts"] = attempts
