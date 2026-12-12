@@ -2,7 +2,7 @@
   "id": "009",
   "type": "reel",
   "publish_at": "2026-12-12T10:52:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -13,5 +13,8 @@
     "cover_frame": 60
   },
   "previous_error": "video upload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "note": "video upload failed on 2026-12-08 and the post was not live; owner asked to publish now (2026-12-12)"
+  "note": "video upload failed on 2026-12-08 and the post was not live; owner asked to publish now (2026-12-12)",
+  "media_id": "18217463854363075",
+  "permalink": "https://www.instagram.com/reel/Dg1z7HxM-Er/",
+  "published_at": "2026-12-12T07:52:41+00:00"
 }
