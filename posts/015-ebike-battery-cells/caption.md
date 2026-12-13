@@ -1,7 +1,7 @@
 # 015 — What's inside an e-bike battery (series vs parallel)
 
 - **Publish:** 2026-12-16T18:30:00+03:00
-- **Pillar:** How it works · **Format:** Carousel 7 · **Music:** none · No affiliate links.
+- **Pillar:** How it works · **Format:** Reel 30.6s · **Music:** none (AI voiceover af_heart + code-made sound) · No affiliate links.
 
 ## Caption
 
@@ -15,9 +15,9 @@ See `caption.txt`.
 ## Engineer review (open)
 
 - [ ] Example pack 10S4P with 3.4 Ah cells is illustrative, not a specific product. OK?
-- [ ] Slide 6: "a worn pack is usually replaced as a whole" (BU-302). I deliberately give no repair/DIY instructions. Want an explicit "don't open or rebuild packs yourself" safety line?
+- [ ] Caption: "a worn pack is usually replaced as a whole" (BU-302). I deliberately give no repair/DIY instructions. Want an explicit "don't open or rebuild packs yourself" safety line?
 - [ ] "BMS watches every group": generalisation (links to post 010). OK?
 
 ## Licenses
 
-- Fonts: Space Grotesk, Inter (SIL OFL 1.1). All graphics drawn in code. Brand names as text only.
+- Fonts: Space Grotesk, Inter (SIL OFL 1.1). All graphics/animation drawn in code. Voice: Kokoro-82M (Apache 2.0), sound effects synthesized in code (tools/sfx.py). Brand names as text only.

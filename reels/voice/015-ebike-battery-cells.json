@@ -1,0 +1,12 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "This e-bike battery is really forty small batteries.",
+  "series": "Each cell gives about three point six volts. Chain ten in a row, and the volts add up: thirty-six.",
+  "parallel": "Put four of those rows side by side, and the capacity adds up. More amp-hours, more range.",
+  "energy": "Multiply the two, and you get watt-hours: the real energy in the pack.",
+  "weak": "The catch? A pack is only as strong as its weakest cell.",
+  "outro": "Send this to a friend who rides an e-bike."
+ }
+}

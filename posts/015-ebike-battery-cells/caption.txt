@@ -7,8 +7,10 @@ Your e-bike battery is dozens of small batteries in one box. Here's how they're 
 
 The catch: a pack is only as strong as its weakest cell. That's why packs use matched cells, a BMS watches them, and worn packs are usually replaced as a whole.
 
-Save this for the next time you compare e-bike batteries.
+Send this to a friend who rides an e-bike.
 
-Sources are on the last slide.
+Source: Battery University, BU-302. The example pack is illustrative, not a specific product.
+
+🎙️ AI voiceover.
 
 #ebike #ebikebattery #lithiumion #howitworks #electricbike
