@@ -30,7 +30,10 @@ Topics span phone, laptop, e-bike, EV, home storage, power stations. Never repea
 
 ## Learning from results
 
-`metrics` (Action, Saturday morning before the weekly batch) writes lifetime totals into `posts/registry.csv`: views, reach, saves, shares, follows (carousels only; Instagram has no follows figure for reels). The columns are filled automatically; leave them empty in new rows.
+`metrics` (Action, Saturday morning before the weekly batch) writes lifetime totals into `posts/registry.csv`: views, reach, saves, shares, follows (carousels only; Instagram has no follows figure for reels). The columns are filled automatically; leave them empty in new rows, and keep the header's column order (`views` sits before `reach`).
+
+**Required step in every weekly batch, before choosing topics:** read these columns, apply the rules below, and say in the final message which results shaped the choice (or that the data is still too thin).
+
 
 - Compare reels only with reels and carousels only with carousels, and skip posts less than 3 days old: their numbers are still growing.
 - Judge by reach, shares ÷ reach (reels) and saves ÷ reach (carousels), not by raw views. With tiny numbers (reach under ~100) a ratio means little; treat it as noise.
