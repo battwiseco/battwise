@@ -28,6 +28,15 @@ Topics span phone, laptop, e-bike, EV, home storage, power stations. Never repea
 - **Timely hooks:** tie posts to the season (winter cold, holiday travel, Black Friday deals, summer heat) when it fits honestly.
 - **Never:** buying followers, likes or views; engagement pods; follow/unfollow; automated likes, comments, follows or DMs. These break Instagram's terms, lower reach, and this account's Meta portfolio was already restricted once (2 Dec 2026) for "automation". Engaging with other accounts is done by hand, by the owner (see `growth/ENGAGEMENT.md`).
 
+## Learning from results
+
+`metrics` (Action, Saturday morning before the weekly batch) writes lifetime totals into `posts/registry.csv`: views, reach, saves, shares, follows (carousels only; Instagram has no follows figure for reels). The columns are filled automatically; leave them empty in new rows.
+
+- Compare reels only with reels and carousels only with carousels, and skip posts less than 3 days old: their numbers are still growing.
+- Judge by reach, shares ÷ reach (reels) and saves ÷ reach (carousels), not by raw views. With tiny numbers (reach under ~100) a ratio means little; treat it as noise.
+- Aim for about 3 of the 5 weekly topics close to what worked (same device, question type or hook style, never the same topic) and 2 that try something new.
+- Results pick topics and hooks. They never loosen the source, safety or honesty rules.
+
 ## Hard rules (check every post)
 
 - Every technical claim has a **primary source** (manufacturer doc, peer-reviewed paper, government/agency data, Battery University). Open the source and verify the number before using it. List sources on the last slide and in `caption.md`.
