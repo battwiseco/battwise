@@ -17,7 +17,7 @@ def shortcode(link):
 
 
 def live_media(uid):
-    """shortcode -> media id, for posts whose post.json has no media_id."""
+    """shortcode -> media id of everything on the account (post.json may lack media_id)."""
     out, after = {}, None
     while True:
         page = call("GET", f"{uid}/media", fields="id,permalink", limit=50, **({"after": after} if after else {}))
@@ -54,9 +54,9 @@ def main():
         meta = posts.get(row["id"])
         if not meta:
             continue
-        mid = meta.get("media_id") or media.get(shortcode(meta.get("permalink")))
+        mid = media.get(shortcode(meta.get("permalink")))
         if not mid:
-            print(f"{row['id']}: not found on the account"); problems += 1
+            print(f"{row['id']}: not on the account anymore ({meta.get('permalink')})"); problems += 1
             continue
         got = 0
         for col, metric in METRICS.items():
