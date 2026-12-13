@@ -2,10 +2,10 @@ import React from "react";
 import { interpolate, useCurrentFrame, Easing } from "remotion";
 import { Bed, C, Frame, HEAD, Hl, Scene, Sfx, Stack, Tag, h1, h2, lead, small, useIn } from "./brand";
 
-// 019 — EV battery packs cost 90% less than in 2008
+// 019 — By 2023, EV battery packs cost 90% less than in 2008
 // Data: US DOE Vehicle Technologies Office, Fact of the Week #1354 (5 Aug 2024) + dataset FOTW_1354_web.xlsx
 // (2023 constant dollars, $/kWh of usable energy, production at scale ≥100,000 packs/year)
-// 30 fps, 1007 frames = 33.6 s, voice + sound (tools/voice.py, tools/sfx.py)
+// 30 fps, 1045 frames = 34.8 s, voice + sound (tools/voice.py, tools/sfx.py)
 
 const COMP = "019-ev-battery-cost";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -18,7 +18,7 @@ const DATA: [number, number][] = [
 const Hook: React.FC = () => (
   <Stack>
     <div style={useIn(0)}><Tag>By the numbers</Tag></div>
-    <div style={{ ...h1, fontSize: 112, ...useIn(3) }}>EV batteries cost <Hl>90% less</Hl> than in 2008.</div>
+    <div style={{ ...h1, fontSize: 112, ...useIn(3) }}>By 2023, EV batteries cost <Hl>90% less</Hl> than in 2008.</div>
     <div style={{ ...lead, color: C.muted, ...useIn(40) }}>US Department of Energy estimate</div>
   </Stack>
 );
@@ -94,11 +94,11 @@ const Outro: React.FC = () => (
 
 export const EvCost: React.FC = () => (
   <Frame>
-    <Bed total={1007} />
-    <Scene comp={COMP} line="hook" from={0} dur={165}><Hook /></Scene>
-    <Scene comp={COMP} line="data" from={165} dur={316}><Chart /></Scene>
-    <Scene comp={COMP} line="pack" from={481} dur={225}><Pack /></Scene>
-    <Scene comp={COMP} line="why" from={706} dur={151}><Why /></Scene>
-    <Scene comp={COMP} line="outro" from={857} dur={150}><Outro /></Scene>
+    <Bed total={1045} />
+    <Scene comp={COMP} line="hook" from={0} dur={188}><Hook /></Scene>
+    <Scene comp={COMP} line="data" from={188} dur={316}><Chart /></Scene>
+    <Scene comp={COMP} line="pack" from={504} dur={240}><Pack /></Scene>
+    <Scene comp={COMP} line="why" from={744} dur={151}><Why /></Scene>
+    <Scene comp={COMP} line="outro" from={895} dur={150}><Outro /></Scene>
   </Frame>
 );

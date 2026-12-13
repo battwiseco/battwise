@@ -1,10 +1,10 @@
-EV battery cost has dropped 90% since 2008. Here are the numbers. 🔋🚗
+EV battery cost dropped 90% from 2008 to 2023. Here are the numbers. 🔋🚗
 
 US Department of Energy estimates for an EV lithium-ion battery pack (2023 dollars, per kWh of usable energy, at 100,000+ packs a year):
 • 2008: $1,415/kWh
 • 2023: $139/kWh
 
-For one 60 kWh pack: about $85,000 then, about $8,300 now. (Pack cost only, not a car price.)
+For one 60 kWh pack: about $85,000 then, about $8,300 in 2023. (Pack cost only, not a car price.)
 
 Why: better chemistry, better manufacturing, and far higher production volume.
 

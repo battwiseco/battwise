@@ -1,7 +1,7 @@
-# 019 — EV battery packs cost 90% less than in 2008
+# 019 — By 2023, EV battery packs cost 90% less than in 2008
 
 - **Publish:** 2026-12-22T18:30:00+03:00
-- **Pillar:** By the numbers · **Format:** Reel 33.6s · **Music:** none (AI voiceover af_heart + code-made sound) · No affiliate links.
+- **Pillar:** By the numbers · **Format:** Reel 34.8s · **Music:** none (AI voiceover af_heart + code-made sound) · No affiliate links.
 
 ## Caption
 
@@ -16,7 +16,7 @@ See `caption.txt`.
 ## Engineer review (open)
 
 - [ ] DOE's figures are modelled estimates (BatPaC from 2018; National Academies for 2008–2015), on usable energy. I say "DOE estimate" on screen. Enough?
-- [ ] 2023 is the latest DOE FOTW value I could verify; the hook uses present tense ("cost 90% less"). OK, or say "by 2023"?
+- [x] 2023 is the latest DOE FOTW value I could verify. Owner asked for "by 2023" (2026-12-14): hook, voiceover and caption now say it.
 - [ ] The 60 kWh example is my own arithmetic, labelled "pack cost only, not a car price". OK?
 
 ## Licenses

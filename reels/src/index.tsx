@@ -24,7 +24,7 @@ const Root: React.FC = () => (
     <Composition id="014-home-battery-hours" component={HomeBattery} durationInFrames={820} fps={30} width={1080} height={1920} />
     <Composition id="015-ebike-battery-cells" component={EbikeCells} durationInFrames={919} fps={30} width={1080} height={1920} />
     <Composition id="016-battery-trash-myth" component={BatteryTrash} durationInFrames={871} fps={30} width={1080} height={1920} />
-    <Composition id="019-ev-battery-cost" component={EvCost} durationInFrames={1007} fps={30} width={1080} height={1920} />
+    <Composition id="019-ev-battery-cost" component={EvCost} durationInFrames={1045} fps={30} width={1080} height={1920} />
     <Composition id="020-wireless-charging" component={WirelessCharge} durationInFrames={986} fps={30} width={1080} height={1920} />
     <Composition id="021-ebike-winter-storage" component={EbikeStore} durationInFrames={1018} fps={30} width={1080} height={1920} />
   </>
