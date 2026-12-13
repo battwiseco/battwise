@@ -1,8 +1,8 @@
 """One-time setup, run by the owner on their own computer:
 
-    python tools/youtube_auth.py "<path to the downloaded client_secret_*.json>"
+    python tools/youtube_auth.py [path to client_secret_*.json]
 
-Opens Google's consent page, checks that the chosen account owns the battwise channel, then saves
+Without a path it takes the newest client_secret*.json in the Downloads folder. Opens Google's consent page, checks that the chosen account owns the battwise channel, then saves
 YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN as GitHub Actions secrets with the gh CLI.
 Nothing secret is printed or written to disk.
 """
@@ -17,9 +17,12 @@ SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.
 
 
 def main():
-    if len(sys.argv) != 2:
-        sys.exit(__doc__)
-    client = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))["installed"]
+    files = [pathlib.Path(sys.argv[1])] if len(sys.argv) > 1 else sorted(
+        (pathlib.Path.home() / "Downloads").glob("client_secret*.json"), key=lambda p: p.stat().st_mtime)
+    if not files:
+        sys.exit("İndirilenler klasöründe client_secret ile başlayan dosya yok. Önce Google'dan 'Download JSON' ile indir.")
+    print(f"Anahtar dosyası: {files[-1].name}")
+    client = json.loads(files[-1].read_text(encoding="utf-8"))["installed"]
     state, verifier = secrets.token_urlsafe(24), secrets.token_urlsafe(64)
     challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
     result = {}
