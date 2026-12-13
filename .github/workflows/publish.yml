@@ -6,6 +6,7 @@ on:
     inputs:
       dry_run: { description: "Dry run (publish nothing)", type: boolean, default: false }
       check_only: { description: "Only verify the token and account", type: boolean, default: false }
+      youtube_test: { description: "Post folder to upload once to YouTube as a private test", type: string, default: "" }
 permissions:
   contents: write
 concurrency: { group: publish, cancel-in-progress: false }
@@ -24,6 +25,18 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           CHECK_ONLY: ${{ inputs.check_only && '1' || '0' }}
         run: python tools/publish.py
+      - name: Upload due reels to YouTube Shorts
+        if: ${{ !cancelled() }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CHANNEL_ID: UCnV-fQHxKFCaMuSyThyHCPQ   # youtube.com/@battwise
+          YT_SINCE: "2026-12-14T00:00:00+03:00"
+          YT_TEST: ${{ inputs.youtube_test }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          CHECK_ONLY: ${{ inputs.check_only && '1' || '0' }}
+        run: python tools/youtube.py
       - name: Save status back to the repo
         if: always()
         run: |

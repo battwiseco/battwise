@@ -82,5 +82,6 @@ Add a row to `posts/registry.csv` with status `draft`.
 1. Push drafts to `main` → GitHub Action `render-review` renders JPEGs/MP4s and opens a **weekly-review** issue (for the owner's information).
 2. Once the render commit lands, Claude sets the batch to `approved` and pushes (owner decision 2026-12-07: no approval needed; silence = publish). If the owner asks for a fix before `publish_at`, apply it (set back to `draft` if it can't be fixed in time).
 3. `publish` (every 15 min) posts approved items at `publish_at` through the official Instagram API.
+4. The same run uploads each reel to YouTube Shorts (`tools/youtube.py`, channel @battwise). The title is the first caption line; set `"youtube_title"` in `post.json` (max 100 characters) when that line doesn't work as a title. The script fills the `youtube` field itself; leave it alone.
 
 Never touch secrets, workflows or published posts.

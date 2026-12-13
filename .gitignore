@@ -8,3 +8,4 @@ reels/node_modules/
 reels/stills/
 review/
 .venv-tts/
+client_secret*.json
