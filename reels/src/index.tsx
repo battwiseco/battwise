@@ -6,6 +6,8 @@ import { ChargeCycles } from "./ChargeCycles";
 import { FreezingCharge } from "./FreezingCharge";
 import { EvWear } from "./EvWear";
 import { ChargerIdle } from "./ChargerIdle";
+import { HomeBattery } from "./HomeBattery";
+import { BatteryTrash } from "./BatteryTrash";
 import { EvCost } from "./EvCost";
 import { WirelessCharge } from "./WirelessCharge";
 import { EbikeStore } from "./EbikeStore";
@@ -18,6 +20,8 @@ const Root: React.FC = () => (
     <Composition id="008-freezing-charge" component={FreezingCharge} durationInFrames={810} fps={30} width={1080} height={1920} />
     <Composition id="009-ev-battery-wear" component={EvWear} durationInFrames={1015} fps={30} width={1080} height={1920} />
     <Composition id="011-charger-plugged-in" component={ChargerIdle} durationInFrames={950} fps={30} width={1080} height={1920} />
+    <Composition id="014-home-battery-hours" component={HomeBattery} durationInFrames={820} fps={30} width={1080} height={1920} />
+    <Composition id="016-battery-trash-myth" component={BatteryTrash} durationInFrames={871} fps={30} width={1080} height={1920} />
     <Composition id="019-ev-battery-cost" component={EvCost} durationInFrames={1007} fps={30} width={1080} height={1920} />
     <Composition id="020-wireless-charging" component={WirelessCharge} durationInFrames={986} fps={30} width={1080} height={1920} />
     <Composition id="021-ebike-winter-storage" component={EbikeStore} durationInFrames={1018} fps={30} width={1080} height={1920} />

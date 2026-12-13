@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "Myth or fact? Old phone batteries can go in the trash.",
+  "fires": "The EPA counted more than two hundred forty fires at sixty-four waste facilities, caused by lithium-ion batteries.",
+  "gadgets": "Mostly from small gadgets: phones, tablets, laptops.",
+  "steps": "Instead, tape the terminals. Bag each battery separately. Then take it to an electronics recycler.",
+  "outro": "Send this to the friend with a drawer full of old phones."
+ }
+}

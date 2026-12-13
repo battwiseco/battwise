@@ -1,7 +1,7 @@
 # 016 — Can old lithium batteries go in the trash?
 
 - **Publish:** 2026-12-17T18:30:00+03:00
-- **Pillar:** Myth or fact · **Format:** Carousel 7 · **Music:** none · No affiliate links.
+- **Pillar:** Myth or fact · **Format:** Reel 29s · **Music:** none (AI voiceover af_heart + code-made sound) · No affiliate links.
 
 ## Caption
 
@@ -14,10 +14,9 @@ See `caption.txt`.
 
 ## Engineer review (open)
 
-- [ ] Format change: planned as a reel, shipped as a carousel because the Kokoro voice model could not be downloaded in this run (Hugging Face blocked). No silent reel shipped.
 - [ ] US-centric (EPA). EU/other regions have their own take-back schemes; I say nothing about them. OK?
 - [ ] "Battery built into a device? Bring the whole device." Matches EPA ("batteries in consumer tools or devices should be brought to..."). OK?
 
 ## Licenses
 
-- Fonts: Space Grotesk, Inter (SIL OFL 1.1). All graphics drawn in code. Brand names as text only.
+- Fonts: Space Grotesk, Inter (SIL OFL 1.1). All graphics/animation drawn in code. Voice: Kokoro-82M (Apache 2.0), sound effects synthesized in code (tools/sfx.py). Brand names as text only.

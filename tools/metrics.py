@@ -16,12 +16,19 @@ def shortcode(link):
     return link.rstrip("/").rsplit("/", 1)[-1] if link else ""
 
 
+def head(caption):
+    return (caption or "").strip()[:120]
+
+
 def live_media(uid):
-    """shortcode -> media id of everything on the account (post.json may lack media_id)."""
+    """shortcode -> media id and caption start -> media id, for everything on the account."""
     out, after = {}, None
     while True:
-        page = call("GET", f"{uid}/media", fields="id,permalink", limit=50, **({"after": after} if after else {}))
-        out.update({shortcode(m.get("permalink")): m["id"] for m in page.get("data", [])})
+        page = call("GET", f"{uid}/media", fields="id,permalink,caption", limit=50, **({"after": after} if after else {}))
+        for m in page.get("data", []):
+            out[shortcode(m.get("permalink"))] = m["id"]
+            if head(m.get("caption")):
+                out.setdefault(head(m["caption"]), m["id"])
         after = page.get("paging", {}).get("cursors", {}).get("after")
         if not after or not page.get("paging", {}).get("next"):
             return out
@@ -48,13 +55,14 @@ def main():
     for pj in POSTS.glob("*/post.json"):
         meta = json.loads(pj.read_text(encoding="utf-8"))
         if meta.get("status") == "published":
+            meta["caption"] = (pj.parent / meta.get("caption_file", "caption.txt")).read_text(encoding="utf-8")
             posts[meta["id"]] = meta
     media, updated, problems = live_media(uid), 0, 0
     for row in rows:
         meta = posts.get(row["id"])
         if not meta:
             continue
-        mid = media.get(shortcode(meta.get("permalink")))
+        mid = media.get(shortcode(meta.get("permalink"))) or media.get(head(meta["caption"]))  # a duplicate may remain
         if not mid:
             print(f"{row['id']}: not on the account anymore ({meta.get('permalink')})"); problems += 1
             continue

@@ -1,7 +1,7 @@
 # 014 — How long can one home battery run your house?
 
 - **Publish:** 2026-12-15T18:30:00+03:00
-- **Pillar:** By the numbers · **Format:** Carousel 7 · **Music:** none · No affiliate links.
+- **Pillar:** By the numbers · **Format:** Reel 27.3s · **Music:** none (AI voiceover af_heart + code-made sound) · No affiliate links.
 
 ## Caption
 
@@ -15,10 +15,9 @@ See `caption.txt`.
 
 ## Engineer review (open)
 
-- [ ] Format change: planned as a reel, shipped as a carousel because the Kokoro voice model could not be downloaded in this run (Hugging Face blocked by the network policy). No silent reel shipped.
 - [ ] Tesla's 13.5 kWh is "energy capacity" from the spec page (footnote points to the tech spec sheet). I don't call it "usable". OK, or should I add a usable/end-of-life caveat?
 - [ ] One brand named as a common example. Prefer a generic "13.5 kWh home battery" without the brand?
 
 ## Licenses
 
-- Fonts: Space Grotesk, Inter (SIL OFL 1.1). All graphics drawn in code. Brand names as text only.
+- Fonts: Space Grotesk, Inter (SIL OFL 1.1). All graphics/animation drawn in code. Voice: Kokoro-82M (Apache 2.0), sound effects synthesized in code (tools/sfx.py). Brand names as text only.

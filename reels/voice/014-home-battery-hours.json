@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "One home battery can run your whole house for about eleven hours.",
+  "math": "It stores thirteen and a half kilowatt-hours. The average US home uses about thirty a day. That's roughly half a day.",
+  "flat": "But run it flat out, and it's empty in just over an hour.",
+  "stretch": "In a power cut, run only what you need. Heating, AC and ovens drain it fastest.",
+  "outro": "Send this to a friend who's shopping for a home battery."
+ }
+}
