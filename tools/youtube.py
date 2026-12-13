@@ -64,9 +64,10 @@ def metadata(post_dir, meta):
 
 
 def find_uploaded(tok, playlist, title):
-    """A lost response can hide a successful upload, so look before trying again."""
-    for it in get(tok, "playlistItems", part="snippet", playlistId=playlist, maxResults=25).get("items", []):
-        if it["snippet"]["title"] == title:
+    """A lost response can hide a successful upload, so look before trying again.
+    Only public videos count: a private YT_TEST copy has the same title."""
+    for it in get(tok, "playlistItems", part="snippet,status", playlistId=playlist, maxResults=25).get("items", []):
+        if it["snippet"]["title"] == title and it["status"]["privacyStatus"] == "public":
             return it["snippet"]["resourceId"]["videoId"]
     return None
 
