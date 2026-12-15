@@ -2,7 +2,7 @@
   "id": "014",
   "type": "reel",
   "publish_at": "2026-12-15T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -11,5 +11,13 @@
   "render": {
     "composition": "014-home-battery-hours",
     "cover_frame": 60
+  },
+  "media_id": "18021509936745628",
+  "permalink": "https://www.instagram.com/reel/Dg-fCVfsBBk/",
+  "published_at": "2026-12-15T16:43:20+00:00",
+  "youtube": {
+    "id": "KDT-An3N1OM",
+    "url": "https://www.youtube.com/shorts/KDT-An3N1OM",
+    "uploaded_at": "2026-12-15T16:44:00+00:00"
   }
 }
