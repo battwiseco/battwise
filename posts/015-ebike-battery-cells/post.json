@@ -2,7 +2,7 @@
   "id": "015",
   "type": "reel",
   "publish_at": "2026-12-16T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -11,5 +11,13 @@
   "render": {
     "composition": "015-ebike-battery-cells",
     "cover_frame": 100
+  },
+  "media_id": "18108319451562011",
+  "permalink": "https://www.instagram.com/reel/DhA9U99hymm/",
+  "published_at": "2026-12-16T15:46:32+00:00",
+  "youtube": {
+    "id": "PjD3WJD2ZzM",
+    "url": "https://www.youtube.com/shorts/PjD3WJD2ZzM",
+    "uploaded_at": "2026-12-16T15:47:07+00:00"
   }
 }
