@@ -2,7 +2,7 @@
   "id": "016",
   "type": "reel",
   "publish_at": "2026-12-17T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -13,11 +13,12 @@
     "cover_frame": 135
   },
   "attempts": 1,
-  "error": "video upload -> 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "retry_after": "2026-12-17T19:44:45+00:00",
   "youtube": {
     "id": "cXIS6s_6zio",
     "url": "https://www.youtube.com/shorts/cXIS6s_6zio",
     "uploaded_at": "2026-12-17T15:45:40+00:00"
-  }
+  },
+  "media_id": "17994256743064032",
+  "permalink": "https://www.instagram.com/reel/DhD--AWJwgP/",
+  "published_at": "2026-12-17T19:58:34+00:00"
 }
