@@ -2,7 +2,7 @@
   "id": "017",
   "type": "carousel",
   "publish_at": "2026-12-18T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/01.jpg",
@@ -12,5 +12,9 @@
     "out/05.jpg",
     "out/06.jpg",
     "out/07.jpg"
-  ]
+  ],
+  "media_id": "18133426114859826",
+  "permalink": "https://www.instagram.com/p/DhGGfzsjEki/",
+  "published_at": "2026-12-18T15:42:18+00:00",
+  "api_error": "POST 17841412466833802/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Topluluğumuzu korumak için bazı hareketleri kısıtlıyoruz. Hata yaptığımızı düşünüyorsan bize bildir.\",\""
 }
