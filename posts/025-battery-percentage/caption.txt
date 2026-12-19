@@ -1,0 +1,15 @@
+How does your phone know its battery percentage? It guesses, and 100% can really be 90%. 📱🔋
+
+Battery University notes a smartphone may show 100% when the battery is only about 90% charged. Here's how the guess works:
+
+1. Voltage: a full cell sits at a higher voltage than an empty one. But load and temperature shift the voltage, so the reading moves.
+2. Counting (coulomb counting): a chip measures the charge flowing in and out. Small errors add up over time.
+3. Learning: modern fuel gauges correct themselves using what they learned from the previous discharge. That's why your percentage can suddenly jump.
+
+Send this to the friend who trusts their battery percentage a little too much.
+
+Source: Battery University, BU-903 "How to Measure State-of-charge".
+
+🎙️ AI voiceover.
+
+#phonebattery #batteryhealth #batterylife #howitworks #techexplained

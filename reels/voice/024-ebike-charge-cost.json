@@ -1,0 +1,10 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "A full e-bike charge costs about nine cents. Here's the math.",
+  "math": "A five hundred watt-hour battery holds half a kilowatt-hour. At the US average of about eighteen cents per kilowatt-hour, that's nine cents.",
+  "big": "Even a big eight hundred watt-hour battery is about fifteen cents. The charger adds a little loss on top.",
+  "outro": "Send this to the friend who thinks an e-bike will wreck their power bill."
+ }
+}

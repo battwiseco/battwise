@@ -1,0 +1,17 @@
+How much does it cost to charge an e-bike battery? About 9 cents. 🚲⚡
+
+The math:
+• A 500 Wh e-bike battery (e.g. Bosch PowerTube 500) holds 0.5 kWh
+• US average home electricity: 18.17¢ per kWh (EIA, September 2026)
+• 0.5 × 18.17¢ ≈ 9¢ for a full charge
+• Even an 800 Wh battery is about 15¢
+
+That's the energy stored in the battery; the charger loses a little extra on top, and your local price may differ.
+
+Send this to the friend who thinks an e-bike will wreck their power bill.
+
+Sources: Bosch eBike Systems, PowerTube battery specs; U.S. EIA, Electric Power Monthly, Table 5.6.A.
+
+🎙️ AI voiceover.
+
+#ebike #ebikebattery #electricbike #ebikecommute #batterytips

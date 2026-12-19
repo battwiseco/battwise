@@ -1,0 +1,17 @@
+Does cold weather damage your phone battery for good? Myth. 📱❄️
+
+When your phone dies at 30% on a freezing day, the battery isn't ruined. Cold slows the chemistry down, so it delivers less while it's cold. Apple says the drop is temporary: battery life returns to normal once the phone warms up.
+
+The numbers:
+• A battery that gives 100% at 27 °C (80 °F) typically delivers about 50% at −18 °C (0 °F) (Battery University, batteries in general)
+• Apple designs iPhone for air temperatures of 0–35 °C (32–95 °F); colder than that, it may shut off or stop charging until it warms up
+
+The real enemy is heat: Apple warns that temperatures above 35 °C (95 °F) can permanently damage battery capacity.
+
+Keep it in an inside pocket, let it warm up if it shuts off, and don't leave it in a parked car.
+
+Send this to the friend whose phone dies on every winter walk.
+
+Sources are on the last slide.
+
+#phonebattery #batteryhealth #iphonebattery #wintertips #techmyths

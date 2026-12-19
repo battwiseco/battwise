@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "Your phone's one hundred percent might really be ninety. Here's how it guesses.",
+  "volt": "Method one: voltage. A full cell sits at a higher voltage than an empty one. But load and cold shift the voltage.",
+  "count": "Method two: counting. A chip measures the charge flowing in and out. Small errors add up over time.",
+  "learn": "So fuel gauges keep learning from each discharge to correct themselves. That's why the number can jump.",
+  "outro": "Send this to the friend who trusts their battery percentage a little too much."
+ }
+}

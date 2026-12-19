@@ -1,0 +1,15 @@
+{
+  "id": "024",
+  "type": "reel",
+  "publish_at": "2026-12-29T18:30:00+03:00",
+  "status": "draft",
+  "caption_file": "caption.txt",
+  "media": [
+    "out/reel.mp4"
+  ],
+  "cover": "out/cover.jpg",
+  "render": {
+    "composition": "024-ebike-charge-cost",
+    "cover_frame": 60
+  }
+}

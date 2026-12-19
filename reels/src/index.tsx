@@ -12,6 +12,9 @@ import { BatteryTrash } from "./BatteryTrash";
 import { EvCost } from "./EvCost";
 import { WirelessCharge } from "./WirelessCharge";
 import { EbikeStore } from "./EbikeStore";
+import { EbikeCost } from "./EbikeCost";
+import { BatteryPercent } from "./BatteryPercent";
+import { PowerBankFlight } from "./PowerBankFlight";
 
 const Root: React.FC = () => (
   <>
@@ -27,6 +30,9 @@ const Root: React.FC = () => (
     <Composition id="019-ev-battery-cost" component={EvCost} durationInFrames={1045} fps={30} width={1080} height={1920} />
     <Composition id="020-wireless-charging" component={WirelessCharge} durationInFrames={986} fps={30} width={1080} height={1920} />
     <Composition id="021-ebike-winter-storage" component={EbikeStore} durationInFrames={1018} fps={30} width={1080} height={1920} />
+    <Composition id="024-ebike-charge-cost" component={EbikeCost} durationInFrames={795} fps={30} width={1080} height={1920} />
+    <Composition id="025-battery-percentage" component={BatteryPercent} durationInFrames={1005} fps={30} width={1080} height={1920} />
+    <Composition id="026-power-bank-checked-bag" component={PowerBankFlight} durationInFrames={1021} fps={30} width={1080} height={1920} />
   </>
 );
 

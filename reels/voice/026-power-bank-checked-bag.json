@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "Myth or fact? You can pack your power bank in your checked bag.",
+  "rule": "Myth. The FAA says power banks and spare lithium batteries go in your carry-on only. If your bag gets checked at the gate, take them out.",
+  "why": "In the cabin, trained crew can deal with a battery fire. The FAA verified eighty-nine battery smoke and fire incidents on planes in one year.",
+  "limit": "Up to one hundred watt-hours is allowed. Many airlines add their own limits.",
+  "outro": "Send this to the friend flying home after the holidays."
+ }
+}
