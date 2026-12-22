@@ -2,7 +2,7 @@
   "id": "019",
   "type": "reel",
   "publish_at": "2026-12-22T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -11,5 +11,13 @@
   "render": {
     "composition": "019-ev-battery-cost",
     "cover_frame": 60
+  },
+  "media_id": "18105032735413469",
+  "permalink": "https://www.instagram.com/reel/DhQda7kKTGF/",
+  "published_at": "2026-12-22T16:15:32+00:00",
+  "youtube": {
+    "id": "NEratbANHHI",
+    "url": "https://www.youtube.com/shorts/NEratbANHHI",
+    "uploaded_at": "2026-12-22T16:16:14+00:00"
   }
 }
