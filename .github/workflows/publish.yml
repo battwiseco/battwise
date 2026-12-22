@@ -1,8 +1,7 @@
 name: publish
 on:
   schedule:
-    # Backup only: GitHub runs these late, sometimes hours late. A scheduled task outside GitHub
-    # starts this workflow by hand shortly before 18:30 TR on weekdays.
+    # GitHub runs these late, sometimes hours late, so a run holds on until the next post is due.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
@@ -11,14 +10,14 @@ on:
       youtube_test: { description: "Post folder to upload once to YouTube as a private test", type: string, default: "" }
 permissions:
   contents: write
-concurrency: { group: publish, cancel-in-progress: false }
+concurrency: { group: "${{ (inputs.dry_run || inputs.check_only || inputs.youtube_test) && 'publish-test' || 'publish' }}", cancel-in-progress: false }
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }   # not the commit that queued this run: it may miss a status saved since
-      - name: Wait if a post is due within minutes
+      - name: Hold until the next post is due (max 320 min)
         if: ${{ !inputs.dry_run && !inputs.check_only && !inputs.youtube_test }}
         run: |
           python tools/wait_due.py
