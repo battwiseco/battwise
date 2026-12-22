@@ -1,7 +1,9 @@
 name: publish
 on:
   schedule:
-    - cron: "*/15 * * * *"   # checks the queue every 15 minutes
+    # Backup only: GitHub runs these late, sometimes hours late. A scheduled task outside GitHub
+    # starts this workflow by hand shortly before 18:30 TR on weekdays.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       dry_run: { description: "Dry run (publish nothing)", type: boolean, default: false }
@@ -15,10 +17,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # not the commit that queued this run: it may miss a status saved since
+      - name: Wait if a post is due within minutes
+        if: ${{ !inputs.dry_run && !inputs.check_only && !inputs.youtube_test }}
+        run: |
+          python tools/wait_due.py
+          git pull --ff-only
+      - name: Pin the media URLs to this commit
+        run: echo "MEDIA_BASE_URL=https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Publish due posts
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}
           IG_API: unified
           IG_USER_ID: "17841412466833802"
           GRAPH_VERSION: v27.0
@@ -43,4 +52,10 @@ jobs:
           git config user.name "battwise-bot"
           git config user.email "actions@users.noreply.github.com"
           git add posts
-          git diff --cached --quiet || (git commit -m "publish: update post status" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "publish: update post status"
+          for i in 1 2 3; do   # main may have moved; a lost status could publish a post twice
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
