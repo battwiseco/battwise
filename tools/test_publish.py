@@ -107,7 +107,11 @@ class WaitTest(unittest.TestCase):
 
     def test_waits_only_for_an_approved_post_due_soon(self):
         self.assertAlmostEqual(self.wait(("approved", 10, {}), ("approved", 1500, {})), 600, delta=1)
-        self.assertEqual(self.wait(("approved", 31, {}), ("draft", 5, {}), ("published", 5, {})), 0)
+        self.assertEqual(self.wait(("approved", 321, {}), ("draft", 5, {}), ("published", 5, {})), 0)
+
+    def test_waits_for_a_retry_time(self):
+        retry = (NOW + dt.timedelta(minutes=60)).isoformat()
+        self.assertAlmostEqual(self.wait(("approved", -5, {"retry_after": retry})), 3600, delta=1)
 
     def test_does_not_hold_up_a_due_post(self):
         self.assertEqual(self.wait(("approved", -5, {}), ("approved", 10, {})), 0)
