@@ -19,7 +19,7 @@ From 21 Dec 2026: 3 Reels + 2 carousels a week. Reels are what reaches non-follo
 Pillars and goals: Myth or fact → shares (DM) · How it works → saves · Buying guide → saves (+ affiliate later) · By the numbers → watch time · News breakdown → trust.
 Topics span phone, laptop, e-bike, EV, home storage, power stations. Never repeat a topic already in `posts/registry.csv`.
 
-**How posts start on time.** GitHub's own schedule runs late (gaps of 3-9 hours were seen on 20-22 Dec 2026), so a `publish` run that starts up to 320 minutes before a post is due stays open and publishes at the exact time (`tools/wait_due.py`). If no run starts in that window, the post still goes out late.
+**How posts start on time.** GitHub's own schedule runs late (gaps of 3-9 hours were seen on 20-22 Dec 2026), so a `publish` run that starts up to 320 minutes before a post is due stays open and publishes at the exact time (`tools/wait_due.py`). As a backup, a scheduled task in the Claude project ("battwise 18:30 paylaşımını başlat", weekdays 18:13 TR) also starts `publish`. If the posting time or days change, change that task too.
 
 ## Growth rules (organic only; owner decision 2026-12-08: no ads)
 
