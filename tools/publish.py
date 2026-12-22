@@ -19,6 +19,9 @@ Retries: if Meta blocks the action (error subcode 2207051, "action blocked") or 
 transient/processing error, the post stays "approved" with a retry_after time (RETRY_HOURS later)
 instead of failing at once, up to MAX_ATTEMPTS tries. After a block, the run stops trying other
 posts so we never hammer the API while the account is restricted.
+A transient error BEFORE media_publish (e.g. a failed video upload) cannot have gone live, so it is
+tried again within the same run (PREPARE_TRIES, PREPARE_WAIT seconds apart) and, if it still fails,
+after PREPARE_RETRY_HOURS instead of RETRY_HOURS. Blocks never get the quick retry.
 """
 import datetime as dt, json, os, pathlib, sys, time, urllib.parse, urllib.request, urllib.error
 
@@ -33,9 +36,25 @@ DRY = os.environ.get("DRY_RUN") == "1"
 MODE = os.environ.get("IG_API", "unified")
 MAX_ATTEMPTS = int(os.environ.get("MAX_ATTEMPTS", "3"))
 RETRY_HOURS = float(os.environ.get("RETRY_HOURS", "4"))
+PREPARE_TRIES = int(os.environ.get("PREPARE_TRIES", "3"))
+PREPARE_WAIT = float(os.environ.get("PREPARE_WAIT", "60"))
+PREPARE_RETRY_HOURS = float(os.environ.get("PREPARE_RETRY_HOURS", "1"))
 BLOCK_MARKERS = ("2207051", "action blocked", "eylem engellendi")
-TRANSIENT_MARKERS = ('"is_transient":true', "ProcessingFailedError", "-> 500", "-> 502", "-> 503", "timed out")
+TRANSIENT_MARKERS = ('"is_transient":true', "ProcessingFailedError", "-> 500", "-> 502", "-> 503", "timed out",
+                     "status ERROR")
 API = f"https://graph.{'instagram' if MODE == 'instagram' else 'facebook'}.com/{VER}"
+
+
+class NotPublished(RuntimeError):
+    """Failed before media_publish was called, so nothing can be live."""
+
+
+def is_blocked(err):
+    return any(m in err for m in BLOCK_MARKERS)
+
+
+def is_transient(err):
+    return not is_blocked(err) and any(m in err for m in TRANSIENT_MARKERS)
 
 
 def call(method, path, **params):
@@ -86,7 +105,8 @@ def url_for(post_dir, rel):
     return f"{BASE}/posts/{post_dir.name}/{rel}"
 
 
-def publish(post_dir, meta, uid):
+def prepare(post_dir, meta, uid):
+    """Create the media container and wait until Meta has processed it. Publishes nothing."""
     caption = (post_dir / meta.get("caption_file", "caption.txt")).read_text(encoding="utf-8").strip()
     kind = meta["type"]
     media = meta["media"]
@@ -114,6 +134,19 @@ def publish(post_dir, meta, uid):
     else:
         raise ValueError(f"unknown type {kind}")
     wait_ready(parent, timeout=900)
+    return parent
+
+
+def publish(post_dir, meta, uid):
+    for n in range(1, PREPARE_TRIES + 1):
+        try:
+            parent = prepare(post_dir, meta, uid)
+            break
+        except Exception as e:
+            if n == PREPARE_TRIES or not is_transient(str(e)):
+                raise NotPublished(str(e)) from e
+            print(f"  upload try {n}/{PREPARE_TRIES} failed, trying again in {PREPARE_WAIT:.0f}s: {e}")
+            time.sleep(PREPARE_WAIT)
     pub = call("POST", f"{uid}/media_publish", creation_id=parent)
     info = call("GET", pub["id"], fields="permalink")
     return pub["id"], info.get("permalink", "")
@@ -121,12 +154,9 @@ def publish(post_dir, meta, uid):
 
 def find_live(uid, caption):
     """Return (media_id, permalink) if a recent post on the account already has this caption.
-    Meta sometimes returns an error from media_publish although the post went live."""
-    try:
-        items = call("GET", f"{uid}/media", fields="id,caption,permalink", limit=25).get("data", [])
-    except Exception as e:
-        print(f"  could not list recent media: {e}")
-        return None
+    Meta sometimes returns an error from media_publish although the post went live.
+    Raises if the account cannot be read: "unknown" must not be mistaken for "not live"."""
+    items = call("GET", f"{uid}/media", fields="id,caption,permalink", limit=25).get("data", [])
     head = caption.strip()[:120]
     for it in items:
         if (it.get("caption") or "").strip()[:120] == head:
@@ -179,14 +209,21 @@ def main():
         if DRY:
             print("  dry run, skipped"); continue
         caption = (pj.parent / meta.get("caption_file", "caption.txt")).read_text(encoding="utf-8").strip()
-        if meta.get("attempts"):  # a previous try errored: make sure it didn't go live anyway
+        try:  # an earlier try, or a run whose status was not saved, may already have put it live
             live = find_live(uid, caption)
-            if live:
-                meta.update(status="published", media_id=live[0], permalink=live[1])
-                meta.pop("retry_after", None)
-                print("  already live", live[1])
-                pj.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        except Exception as e:
+            live = None
+            print(f"  could not list recent media: {e}")
+            if meta.get("attempts"):
+                print("  an earlier try may be live; skipped until the account can be read")
+                failed = True
                 continue
+        if live:
+            meta.update(status="published", media_id=live[0], permalink=live[1])
+            meta.pop("retry_after", None)
+            print("  already live", live[1])
+            pj.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            continue
         try:
             mid, link = publish(pj.parent, meta, uid)
             meta.update(status="published", media_id=mid, permalink=link, published_at=now.isoformat(timespec="seconds"))
@@ -195,8 +232,13 @@ def main():
             print("  ok", link)
         except Exception as e:  # keep going with other posts, fail the run at the end
             err = str(e)
-            time.sleep(20)  # give Meta a moment, then check whether it went live despite the error
-            live = find_live(uid, caption)
+            live = None
+            if not isinstance(e, NotPublished):
+                time.sleep(20)  # give Meta a moment, then check whether it went live despite the error
+                try:
+                    live = find_live(uid, caption)
+                except Exception as e2:  # checked again before the next try
+                    print(f"  could not list recent media: {e2}")
             if live:
                 meta.update(status="published", media_id=live[0], permalink=live[1],
                             published_at=now.isoformat(timespec="seconds"), api_error=err[:300])
@@ -204,12 +246,13 @@ def main():
                 print("  API returned an error but the post is live:", live[1])
                 pj.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
                 continue
-            blocked = any(m in err for m in BLOCK_MARKERS)
+            blocked = is_blocked(err)
             attempts = meta.get("attempts", 0) + 1
             meta["attempts"] = attempts
             meta["error"] = err[:500]
-            if (blocked or any(m in err for m in TRANSIENT_MARKERS)) and attempts < MAX_ATTEMPTS:
-                retry = now + dt.timedelta(hours=RETRY_HOURS)
+            if (blocked or is_transient(err)) and attempts < MAX_ATTEMPTS:
+                quick = isinstance(e, NotPublished) and not blocked
+                retry = now + dt.timedelta(hours=PREPARE_RETRY_HOURS if quick else RETRY_HOURS)
                 meta["retry_after"] = retry.isoformat(timespec="seconds")
                 print(f"  {'BLOCKED' if blocked else 'TRANSIENT'} (attempt {attempts}/{MAX_ATTEMPTS}), retry after {meta['retry_after']}: {e}")
             else:
