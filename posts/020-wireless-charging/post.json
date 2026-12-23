@@ -2,7 +2,7 @@
   "id": "020",
   "type": "reel",
   "publish_at": "2026-12-23T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -11,5 +11,13 @@
   "render": {
     "composition": "020-wireless-charging",
     "cover_frame": 60
+  },
+  "media_id": "18109794014647648",
+  "permalink": "https://www.instagram.com/reel/DhS9Acbqrn5/",
+  "published_at": "2026-12-23T15:30:02+00:00",
+  "youtube": {
+    "id": "xc6guvGH2UQ",
+    "url": "https://www.youtube.com/shorts/xc6guvGH2UQ",
+    "uploaded_at": "2026-12-23T15:30:41+00:00"
   }
 }
