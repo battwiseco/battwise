@@ -2,7 +2,7 @@
   "id": "022",
   "type": "carousel",
   "publish_at": "2026-12-25T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/01.jpg",
@@ -12,5 +12,8 @@
     "out/05.jpg",
     "out/06.jpg",
     "out/07.jpg"
-  ]
+  ],
+  "media_id": "17984306258915162",
+  "permalink": "https://www.instagram.com/p/DhYGp-rj_6e/",
+  "published_at": "2026-12-25T15:30:02+00:00"
 }
