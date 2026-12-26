@@ -2,7 +2,7 @@
   "id": "030",
   "type": "reel",
   "publish_at": "2027-01-06T18:30:00+03:00",
-  "status": "draft",
+  "status": "approved",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
