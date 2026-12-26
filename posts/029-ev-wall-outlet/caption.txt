@@ -1,0 +1,16 @@
+How fast does a normal wall outlet charge an EV? About 5 miles of range per hour. 🚗🔌
+
+The numbers (US Department of Energy, Alternative Fuels Data Center):
+• Level 1, a regular 120 V outlet: about 5 miles (8 km) of range per hour
+• Level 2, a 240 V home charger: about 25 miles (40 km) per hour
+• DC fast charging: about 100 to 200+ miles in 30 minutes
+
+So 10 hours overnight on a wall outlet is about 50 miles (80 km). The DOE says Level 1 can easily cover most drivers' needs. Real speeds vary by car, charger, weather and battery level.
+
+Send this to the friend who thinks an EV needs a fast charger at home.
+
+Source: U.S. DOE, Alternative Fuels Data Center, "Electric Vehicle Charging Stations".
+
+🎙️ AI voiceover.
+
+#evcharging #electriccar #ev #homecharging #evtips

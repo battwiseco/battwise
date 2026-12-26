@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "Myth or fact? If a charger fits your e-bike, it's safe to use.",
+  "myth": "Myth. US safety regulators warn that universal chargers can fit and still be wrong for your battery.",
+  "number": "They got one hundred fifty-six fire and overheating reports linked to universal chargers, in under eighteen months.",
+  "do": "Use the charger that came with it, or one the maker approves. And never charge while you sleep.",
+  "outro": "Send this to the e-bike rider who lost their charger."
+ }
+}

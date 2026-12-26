@@ -1,0 +1,17 @@
+How do solid-state batteries work? They promise twice the energy of regular lithium-ion. 🔋⚡
+
+Today's lithium-ion cell: a graphite anode, and a liquid electrolyte soaked into a thin porous separator. Lithium ions shuttle through that liquid.
+
+A solid-state battery swaps two parts:
+• Graphite → pure lithium metal
+• Liquid electrolyte → a solid polymer or ceramic layer
+
+The catch (Battery University): solid-state cells tend to have high internal resistance, poor low-temperature performance, and can still grow dendrites, tiny metal filaments. Many designs are being tested and there's no clear winner yet.
+
+Send this to the friend waiting for solid-state before buying an EV.
+
+Source: Battery University, BU-212 "Future Batteries".
+
+🎙️ AI voiceover.
+
+#solidstatebattery #batterytech #electricvehicles #lithiumion #howitworks

@@ -1,0 +1,18 @@
+Do solar panels keep your power on in a blackout? Mostly myth. ☀️🔌
+
+The grid goes down on a sunny day, and most rooftop solar systems switch off with it. The US Department of Energy explains that solar systems generally depend on the grid to produce power, and for safety reasons they're designed to switch off when grid power cuts out.
+
+What keeps the lights on: solar plus a home battery. When the grid fails, a battery system detects it within seconds and runs your home as an "island," and the panels can recharge the battery.
+
+Even then:
+• Everything running at once must stay under the battery's power rating (kW)
+• Stored energy (kWh) runs out, so do power-hungry chores before a storm
+• Ask your installer which circuits are backed up
+
+Why it matters: US electricity customers averaged 11 hours without power in 2024, nearly twice the average of the decade before (EIA).
+
+Send this to the friend getting solar panels this year.
+
+Sources are on the last slide.
+
+#solarpanels #homebattery #solarbattery #poweroutage #solarenergy

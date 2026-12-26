@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "Solid-state batteries promise twice the energy. Here's how.",
+  "today": "Today's lithium-ion uses graphite, and a liquid electrolyte in a thin separator.",
+  "swap": "Solid-state swaps the graphite for lithium metal, and the liquid for a solid ceramic or polymer.",
+  "catch": "The catch: lithium can still grow metal spikes called dendrites. And it struggles in the cold.",
+  "outro": "Send this to the friend waiting for solid-state before buying an EV."
+ }
+}

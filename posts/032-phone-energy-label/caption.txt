@@ -1,0 +1,17 @@
+Buying a new phone? Check the battery life on the EU energy label first. 📱🔋
+
+Since 20 June 2025, every new smartphone and slate tablet sold in the EU carries an energy label. What to look at:
+
+1. Battery endurance per cycle: hours and minutes of use per full charge, from a standard test that copies typical use
+2. Battery endurance in cycles: how many full charge cycles before the battery drops to 80% of its original capacity. The legal minimum is 800 cycles at 80% or more
+3. Drop resistance class: A (toughest) to E
+4. Repairability class: A (most repairable) to E, the first EU label with a repair score
+5. IP rating: dust and water protection (IP68 = dust-tight and can go under 1 m of water)
+
+Scan the QR code for the model's full details in the EU database (EPREL). EU rules also require spare parts for 7 years after a model stops being sold, and OS updates for at least 5 years after the last unit is sold.
+
+Send this to the friend shopping for a new phone.
+
+Sources are on the last slide.
+
+#phonebattery #smartphone #batterylife #techtips #buyingguide

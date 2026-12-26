@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>battwise 028 — Do solar panels keep your power on in a blackout?</title>
+<link rel="stylesheet" href="../../brand/battwise.css">
+<style>
+  .stamp { align-self: flex-start; font-family: "Space Grotesk"; font-weight: 700; font-size: 130px; letter-spacing: 0.04em; color: var(--warn);
+    border: 10px solid var(--warn); border-radius: 28px; padding: 0 40px 10px; transform: rotate(-5deg); }
+  .big { font-family: "Space Grotesk"; font-weight: 700; font-size: 220px; line-height: .9; letter-spacing: -0.05em; }
+  .flow { display: flex; align-items: center; gap: 18px; font-family: "Space Grotesk"; font-weight: 700; font-size: 40px; }
+  .flow .box { padding: 22px 26px; border-radius: 20px; border: 3px solid rgba(234,248,243,.25); }
+  .flow .off { color: #FF8A6B; border-color: #FF8A6B; }
+  .flow .on { color: #1FD6B4; border-color: #1FD6B4; }
+  .flow .arrow { color: #9CBACB; font-size: 46px; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="slide">
+  <div class="body">
+    <span class="tag">Myth or fact?</span>
+    <h1>Solar panels keep your lights on in a <span class="hl">blackout.</span></h1>
+    <p class="lead">The grid goes down on a sunny day. Your roof is full of panels. Do the lights stay on? Swipe →</p>
+  </div>
+</section>
+
+<!-- 2 · Verdict -->
+<section class="slide">
+  <div class="body">
+    <div class="stamp">MYTH</div>
+    <h2>Most solar systems <span class="warn">switch off</span> when the grid does.</h2>
+    <p class="lead">US Department of Energy: solar systems generally depend on the grid to produce power, and for safety reasons they're designed to switch off if grid power cuts out.</p>
+  </div>
+</section>
+
+<!-- 3 · Why -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Solar only, no battery</span>
+    <h2>Sun is shining. <span class="warn">Power is still off.</span></h2>
+    <div class="flow"><span class="box">Grid down</span><span class="arrow">→</span><span class="box off">Solar switches off</span><span class="arrow">→</span><span class="box off">Dark</span></div>
+    <p class="lead">A home battery maker says it plainly: a traditional solar system without a battery does not function during a grid outage.</p>
+  </div>
+</section>
+
+<!-- 4 · What works -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Solar + home battery</span>
+    <h2>A battery lets solar run as an <span class="hl">"island."</span></h2>
+    <div class="flow"><span class="box">Grid down</span><span class="arrow">→</span><span class="box on">Home disconnects</span><span class="arrow">→</span><span class="box on">Lights on</span></div>
+    <p class="lead">DOE: within seconds, home solar systems with battery storage detect the loss of grid power and switch to "islanded" mode. The panels can then recharge the battery.</p>
+  </div>
+</section>
+
+<!-- 5 · Limits -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">Even with a battery</span>
+    <h2>It can't run <span class="hl">everything at once.</span></h2>
+    <ul class="list">
+      <li><span class="n">1</span><span>Everything running together must stay under the battery's power rating (kW).</span></li>
+      <li><span class="n">2</span><span>Stored energy (kWh) runs out. Do power-hungry chores before a storm.</span></li>
+      <li><span class="n">3</span><span>Ask your installer exactly which circuits are backed up.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6 · Why it matters -->
+<section class="slide">
+  <div class="body">
+    <span class="tag ghost">US outages, 2024 (EIA)</span>
+    <div class="big"><span class="hl">11 h</span></div>
+    <h2>without power, on average, per customer.</h2>
+    <p class="lead">Nearly twice the yearly average of the decade before. Most of it came from major events like hurricanes.</p>
+  </div>
+</section>
+
+<!-- 7 · Sources -->
+<section class="slide">
+  <div class="body" style="gap:30px">
+    <span class="tag">Bottom line</span>
+    <h2>Solar alone goes dark. <span class="hl">Solar + battery keeps going.</span></h2>
+    <p class="lead">Send this to the friend getting solar panels this year.</p>
+    <div class="card sources">
+      <b>Sources</b><br>
+      U.S. DOE, "Solar and Resilience Basics" (energy.gov)<br>
+      Tesla Support, "Best Practices During Power Outages"<br>
+      U.S. EIA, Today in Energy, "Hurricanes in 2024 led to the most hours without power in the United States in 10 years"
+    </div>
+  </div>
+</section>
+
+<script src="../../brand/frame.js"></script>
+</body>
+</html>

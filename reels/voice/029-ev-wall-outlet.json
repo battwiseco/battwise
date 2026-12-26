@@ -1,0 +1,10 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "A normal wall outlet adds about five miles of EV range per hour.",
+  "levels": "That's Level one, on a hundred and twenty volts. A Level two home charger: about twenty-five miles per hour. DC fast: one to two hundred miles in thirty minutes.",
+  "night": "Ten hours overnight is about fifty miles. Enough for most drivers, says the US Department of Energy.",
+  "outro": "Send this to the friend who thinks an EV needs a fast charger at home."
+ }
+}
