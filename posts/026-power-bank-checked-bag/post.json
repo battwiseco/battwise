@@ -2,7 +2,7 @@
   "id": "026",
   "type": "reel",
   "publish_at": "2026-12-31T18:30:00+03:00",
-  "status": "approved",
+  "status": "published",
   "caption_file": "caption.txt",
   "media": [
     "out/reel.mp4"
@@ -11,5 +11,13 @@
   "render": {
     "composition": "026-power-bank-checked-bag",
     "cover_frame": 60
+  },
+  "media_id": "17924380350519652",
+  "permalink": "https://www.instagram.com/reel/DhnjimuBh56/",
+  "published_at": "2026-12-31T15:30:02+00:00",
+  "youtube": {
+    "id": "F-Tcu8KDRUw",
+    "url": "https://www.youtube.com/shorts/F-Tcu8KDRUw",
+    "uploaded_at": "2026-12-31T15:32:13+00:00"
   }
 }
