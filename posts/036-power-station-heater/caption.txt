@@ -1,0 +1,17 @@
+Can a portable power station run a space heater all night? Myth. ❄️🔌
+
+Space heaters are some of the hungriest things you can plug in: a typical one pulls 400 to 1,500 watts.
+
+The math, with the common power station rule of thumb (runtime ≈ Wh × 0.8 ÷ device watts):
+• 1,000 Wh station + 1,500 W heater ≈ 32 minutes
+• Same station + 60 W laptop ≈ 13 hours
+
+Power stations shine with small, steady loads: phones, lights, Wi-Fi, laptops. For warmth in a winter blackout, plan with the real numbers, not hope.
+
+Send this to the friend who bought a power station for the next storm.
+
+Sources: U.S. Office of Congressional Workplace Rights, "Portable Space Heaters" fact sheet; Jackery runtime FAQ (Nov 2026).
+
+🎙️ AI voiceover.
+
+#powerstation #poweroutage #spaceheater #winterstorm #backuppower

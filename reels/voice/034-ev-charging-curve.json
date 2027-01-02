@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "This EV is sold with a one hundred seventy kilowatt peak. By eighty percent, it's down to sixty-four.",
+  "curve": "In an EPA example, it peaks early, then the power slides down as the battery fills.",
+  "time": "Ten to fifty percent took fourteen minutes. Fifty to eighty took nineteen more.",
+  "after": "After about eighty percent, many EVs drop to very low charging rates.",
+  "outro": "Send this to a friend planning their first EV road trip. Charge to about eighty, and go."
+ }
+}

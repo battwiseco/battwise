@@ -1,0 +1,13 @@
+Buying an e-bike? Check the e-bike battery before the motor. 5 checks. 🚲🔋
+
+1. Safety certification: UL 2849 covers the whole e-bike electrical system, UL 2271 the battery. The US CPSC urges buying e-bikes and batteries certified to the applicable safety standards.
+2. Capacity in watt-hours (Wh = V × Ah). 36 V × 14 Ah ≈ 500 Wh. Range still varies a lot: Bosch says under 30 to about 100 miles on one charge, depending on assist level, rider weight, terrain and tire pressure.
+3. Its own charger. CPSC: only use the charger provided with, or recommended by, the maker.
+4. A removable battery, so you can store it off the bike in winter (Bosch: 30–60% charge, 0–20 °C / 32–68 °F).
+5. Buying used? Ask a dealer to test the remaining capacity, and never accept a pack that was modified or rebuilt with used cells.
+
+Save this, or send it to the friend who's about to buy an e-bike.
+
+Sources are on the last slide.
+
+#ebike #ebikebattery #electricbike #ebikelife #bikecommute

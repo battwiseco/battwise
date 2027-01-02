@@ -18,6 +18,9 @@ import { PowerBankFlight } from "./PowerBankFlight";
 import { EvOutlet } from "./EvOutlet";
 import { SolidState } from "./SolidState";
 import { EbikeCharger } from "./EbikeCharger";
+import { EvCurve } from "./EvCurve";
+import { GridBatteries } from "./GridBatteries";
+import { PowerHeater } from "./PowerHeater";
 
 const Root: React.FC = () => (
   <>
@@ -39,6 +42,9 @@ const Root: React.FC = () => (
     <Composition id="029-ev-wall-outlet" component={EvOutlet} durationInFrames={895} fps={30} width={1080} height={1920} />
     <Composition id="030-solid-state-battery" component={SolidState} durationInFrames={888} fps={30} width={1080} height={1920} />
     <Composition id="031-ebike-charger-myth" component={EbikeCharger} durationInFrames={930} fps={30} width={1080} height={1920} />
+    <Composition id="034-ev-charging-curve" component={EvCurve} durationInFrames={975} fps={30} width={1080} height={1920} />
+    <Composition id="035-grid-batteries" component={GridBatteries} durationInFrames={880} fps={30} width={1080} height={1920} />
+    <Composition id="036-power-station-heater" component={PowerHeater} durationInFrames={840} fps={30} width={1080} height={1920} />
   </>
 );
 

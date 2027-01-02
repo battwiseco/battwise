@@ -1,0 +1,19 @@
+Why your EV's fast charging speed drops after 80%: 170 kW peak, 64 kW by 80%. ⚡🚗
+
+In a US EPA presentation on DC fast charging, a 2023 Volkswagen ID.4 sold with a 170 kW peak charge rate peaked at 178 kW early in the session, slid to 93 kW around the middle, and was down to 64 kW by 80%.
+
+The time tells the story:
+• 10% → 50%: about 14 minutes
+• 50% → 80%: about 19 more minutes
+
+EPA notes that EVs front-load their fastest charging and taper as they approach full, and that many drop to extremely low rates after about 80%. Near full, the battery can't safely take as much current.
+
+Road trip tip: charging from low to about 80% is where charging is fastest. Every car's curve is different, and a cold battery charges slower.
+
+Send this to a friend planning their first EV road trip.
+
+Source: U.S. EPA, "DC Fast Charging Information for Consumers" (May 2024). Battery University, BU-409.
+
+🎙️ AI voiceover.
+
+#evcharging #electricvehicle #fastcharging #evroadtrip #evbattery

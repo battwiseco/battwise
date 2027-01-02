@@ -1,0 +1,15 @@
+Do you need to charge a new phone for 8 hours before first use? Myth. 📱🔋
+
+That rule comes from old nickel batteries (NiCd, NiMH), which makers said to trickle-charge for 16–24 hours when new. Lithium-ion, the battery in your phone and laptop, is different: it's ready out of the box and doesn't need priming.
+
+What to know:
+• The "break-in" already happened at the factory: new cells go through charge cycles and rest periods that can take weeks
+• Charge whenever you like. No need to drain it first
+• Partial charges are fine, and keeping it at 100% for long is what stresses lithium-ion
+• A full drain-and-charge may recalibrate the battery percentage, but it doesn't improve the battery
+
+Send this to whoever just got a new phone for the holidays.
+
+Sources: Battery University (BU-701, BU-409); Apple, "Batteries: Why Lithium-ion?"
+
+#phonebattery #batteryhealth #newphone #lithiumion #batterytips

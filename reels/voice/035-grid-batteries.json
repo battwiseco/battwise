@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "US grid batteries hit nearly fifty-two gigawatts in twenty twenty-six. Here's their daily job.",
+  "noon": "At midday, solar makes more power than the grid needs. The batteries soak up the extra.",
+  "evening": "After sunset, they send it back, in the evening and early morning.",
+  "california": "In California, battery output tripled in just two years.",
+  "outro": "Send this to the friend who says solar is useless at night."
+ }
+}

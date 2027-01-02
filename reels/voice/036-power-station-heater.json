@@ -1,0 +1,11 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": {
+  "hook": "Myth or fact? A power station can run your space heater all night.",
+  "myth": "Myth. A typical space heater pulls up to fifteen hundred watts.",
+  "math": "A one thousand watt-hour station, at that draw, lasts about thirty-two minutes.",
+  "instead": "The same station runs a sixty watt laptop for about thirteen hours.",
+  "outro": "Send this to the friend who bought a power station for the next storm."
+ }
+}

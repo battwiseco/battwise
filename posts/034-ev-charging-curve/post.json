@@ -1,0 +1,16 @@
+{
+  "id": "034",
+  "type": "reel",
+  "publish_at": "2027-01-12T18:30:00+03:00",
+  "status": "draft",
+  "caption_file": "caption.txt",
+  "media": [
+    "out/reel.mp4"
+  ],
+  "cover": "out/cover.jpg",
+  "render": {
+    "composition": "034-ev-charging-curve",
+    "cover_frame": 60
+  },
+  "youtube_title": "Why your EV's peak charging speed doesn't last (170 kW \u2192 64 kW)"
+}

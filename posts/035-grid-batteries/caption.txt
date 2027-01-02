@@ -1,0 +1,19 @@
+How grid battery storage works: the US had nearly 52 GW of it by mid-2026. 🔋☀️
+
+What those batteries do all day:
+• Midday: solar makes more power than the grid needs, so the batteries charge
+• Evening and early morning: there's less sun, so they send that power back to the grid
+
+The numbers (U.S. EIA):
+• 43.6 GW of utility-scale battery capacity at the end of 2025, +8.3 GW in the first half of 2026
+• About 70% average growth per year over the last three years
+• In California's grid (CAISO), battery output in January–May 2026 was three times the same months of 2024
+• Operators plan about 54 GW more by the end of 2028
+
+Send this to the friend who says solar is useless at night.
+
+Sources: U.S. EIA, Today in Energy (16 Jun 2026; 7 Aug 2026).
+
+🎙️ AI voiceover.
+
+#batterystorage #energystorage #solarpower #powergrid #renewableenergy
